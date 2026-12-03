@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SimpliSafe: Three Layers of Protection, and the Contract Underneath | Éclat Magazine</title>
+    <meta name="description" content="SimpliSafe sells prevention, detection and response as three layers, with a 60-day return and installation from $124.99. What to decide before the discount.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600;1,700&family=Jost:wght@300;400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --ivory: #FCFAF5;
+            --white: #FFFFFF;
+            --ink: #0C0C0E;
+            --cobalt: #1D3FE0;
+            --muted: #6E6E72;
+            --line: #D9D3C8;
+            --transition: all 0.35s ease;
+        }
+        ::selection { background: var(--ink); color: var(--ivory); }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--ivory);
+            color: var(--ink);
+            line-height: 1.8;
+        }
+        h1,h2,h3,h4 { font-family: 'Playfair Display', serif; font-weight: 700; }
+        .container { max-width: 1260px; margin: 0 auto; padding: 0 24px; }
+        header {
+            position: sticky; top: 0; z-index: 999;
+            background: rgba(252,250,245,0.9);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--line);
+        }
+        .nav-wrap { display: flex; justify-content: space-between; align-items: center; height: 76px; }
+        .logo {
+            font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 800;
+            color: var(--ink); text-decoration: none; letter-spacing: -0.5px;
+        }
+        .logo span { color: var(--cobalt); font-style: italic; }
+        .nav-links a {
+            color: var(--muted); text-decoration: none; margin-left: 30px;
+            font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px;
+            text-transform: uppercase; transition: var(--transition);
+        }
+        .nav-links a:hover { color: var(--cobalt); }
+        .article-wrap { max-width: 780px; margin: 70px auto; }
+        .post-meta {
+            font-family: 'Jost', sans-serif; font-size: 12px; letter-spacing: 2px;
+            text-transform: uppercase; color: var(--cobalt); margin-bottom: 24px;
+            border-bottom: 1px solid var(--line); padding-bottom: 20px;
+        }
+        .article-wrap h1 { font-size: 46px; line-height: 1.15; margin-bottom: 34px; font-weight: 800; }
+        .article-wrap h1 em { font-style: italic; color: var(--cobalt); font-weight: 600; }
+        .article-body p { font-size: 17px; color: #3A3A3E; font-weight: 300; margin-bottom: 24px; }
+        .article-body h2 { font-size: 28px; margin: 52px 0 22px; font-weight: 700; }
+        .article-body h2 em { font-style: italic; color: var(--cobalt); }
+        .pros-cons {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin: 48px 0;
+            border: 1px solid var(--line);
+        }
+        .pros, .cons { padding: 32px; }
+        .pros { border-right: 1px solid var(--line); }
+        .pros h3 { font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #2E7D32; margin-bottom: 16px; }
+        .cons h3 { font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #B3261E; margin-bottom: 16px; }
+        .pros p, .cons p { color: var(--muted); font-size: 15px; margin-bottom: 8px; font-weight: 300; }
+        .buy-block {
+            text-align: center; padding: 56px 44px;
+            background: var(--ink); color: var(--ivory); margin: 56px 0;
+        }
+        .buy-block h3 { font-size: 30px; color: var(--ivory); margin-bottom: 14px; }
+        .buy-block h3 em { font-style: italic; color: var(--white); }
+        .buy-block p { color: rgba(252,250,245,0.65); margin-bottom: 12px; font-weight: 300; }
+        .btn-ink {
+            display: inline-block; margin-top: 18px; padding: 15px 42px;
+            background: var(--cobalt); color: #fff; text-decoration: none;
+            font-family: 'Jost', sans-serif; font-weight: 500; letter-spacing: 2px;
+            text-transform: uppercase; font-size: 13px; transition: var(--transition);
+        }
+        .btn-ink:hover { background: var(--white); color: var(--ink); }
+        .related-posts { margin-top: 70px; }
+        .related-posts h2 { font-size: 28px; margin-bottom: 26px; }
+        .related-posts a {
+            color: var(--ink); text-decoration: none; display: block; margin-bottom: 10px;
+            font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase;
+            transition: var(--transition);
+        }
+        .related-posts a:hover { color: var(--cobalt); }
+        footer {
+            background: var(--ivory); border-top: 1px solid var(--line);
+            padding: 56px 0 30px; margin-top: 80px;
+        }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 44px; }
+        .footer-col h4 { font-size: 13px; font-family: 'Jost', sans-serif; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 18px; }
+        .footer-col p { color: var(--muted); font-size: 14px; font-weight: 300; }
+        .footer-col a { display: block; color: var(--muted); text-decoration: none; margin-bottom: 10px; font-size: 14px; transition: var(--transition); }
+        .footer-col a:hover { color: var(--cobalt); }
+        .copyright {
+            text-align: center; font-family: 'Jost', sans-serif; font-size: 12px;
+            letter-spacing: 2px; text-transform: uppercase; color: var(--muted);
+            padding-top: 22px; border-top: 1px solid var(--line);
+        }
+        @media(max-width:768px){ .pros-cons{grid-template-columns:1fr;} .pros{border-right:none;border-bottom:1px solid var(--line);} .footer-grid{grid-template-columns:1fr 1fr;} .article-wrap h1{font-size:34px;} }
+        @media(max-width:600px){ .footer-grid{grid-template-columns:1fr;} .nav-links{display:none;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Éclat<span>&amp;</span>Co</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">The Edit</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published — Sep 4, 2026 · Lifestyle</div>
+    <h1>SimpliSafe: Three Layers of Protection, and the Contract Underneath</h1>
+
+    <div class="article-body">
+        <p>Every home security page sells fear; SimpliSafe sells a sequence. Its own structure is unusually specific about that — prevent at the perimeter, alarm at points of entry, then get fast emergency response — and calls it three layers of protection. That framing is worth taking seriously, because it is the only part of the page that tells you how the system is meant to work rather than what it costs. The offer on top of it is 70% off any new system, which is a large number attached to a decision you will live with for years.</p>
+        <h2>The three layers are three separate purchases</h2>
+        <table>
+            <thead><tr><th>Layer</th><th>What it does</th><th>What to decide before buying</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Prevent at the perimeter</td><td>Discourages entry before it starts</td><td>Whether you can reach the boundary of the property or only the door</td></tr>
+            <tr>
+            <td>Alarm at points of entry</td><td>Detects an opening and raises the alarm</td><td>How many openings you actually have, counted twice</td></tr>
+            <tr>
+            <td>Fast emergency response</td><td>Turns the alarm into a dispatched response</td><td>Whether monitoring is included or a separate monthly line</td></tr>
+            <tr>
+            <td>Privacy</td><td>Keeps the system from becoming a window into the home</td><td>Whether the design avoids cameras or microphones in living space</td></tr>
+            <tr>
+            <td>Setup</td><td>Describes itself as easy to install yourself</td><td>Whether you want to be the installer or pay for one</td></tr>
+            <tr>
+            <td>Support when choosing</td><td>A guided route for people who do not know the layout</td><td>Whether the guided route adds hardware you did not ask for</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://link.collabglow.com/t/f029NXggcS_bN0mEYDTD_bIJPyfeJ_bpq5ZSylJ4z6cS_bbbu9ELJ46BXE9K85V9Jjlj1VxYyA_aw6Oo6dHuZbTX7Oum5deKN1AfOn_a94mvU_c?url=https%3A%2F%2Fsimplisafe.com" target="_blank" rel="sponsored nofollow noopener">Shop Simplisafe</a>.</p>
+        <p>The mistake this table prevents is buying the middle layer only. Detection without response is a loud noise; response without detection is a subscription with nothing to trigger it. A house needs at least one device per layer before the system is a system, which is why the package builder matters more than the discount on any individual component.</p>
+        <h2>What the discount is really applied to</h2>
+        <p>Seventy per cent off a new system is a statement about hardware, not about the total cost of ownership. Hardware is the one part of home security that does not recur; monitoring does, and so does the equipment you will add in year two. When a discount of that size is on the table, the honest comparison is not against the previous hardware price, it is against the cost of the same coverage over three years. Do that sum before the offer expires, because the offer is designed to make the sum feel unnecessary.</p>
+        <p>The page also carries a professional installation option starting at $124.99, which is the only price it states plainly for a service. That figure is a useful anchor: if you are unsure whether self-installation is realistic, $124.99 is the price of removing the doubt, and it is small next to the cost of a system that was never set up properly. The page shows a $500 figure alongside the system offer; check what it refers to before treating it as your budget.</p>
+        <h2>The return window is the real trial period</h2>
+        <p>A 60-day money-back guarantee with free return shipping is described as the longest trial period among major home security brands, and it changes how you should buy. <strong>Sixty days is long enough to live with the app</strong>, discover which sensor is in the wrong place and find out whether the alarm is audible from the bedroom. Buy the system you think you need, install it within the first week, and use the remaining seven to judge it. The guarantee is worth nothing if the box stays in the hallway until day fifty-five.</p>
+        <h2>Six things to settle before you choose a package</h2>
+        <ul>
+            <li>Count the openings — doors and ground-floor windows — and add the garage or side gate now rather than later.</li>
+            <li>Read what the monitoring plan includes, because the app and the response layer are usually separate from hardware.</li>
+            <li>Check whether the warranty that comes with a subscription differs from the one without it.</li>
+            <li>Ask what happens to the system if you cancel monitoring, since a system that stops reporting is not an asset.</li>
+            <li>Confirm the return conditions: original packaging, removal of adhesive mounts, and who pays the shipping.</li>
+            <li>Decide whether you want professional installation before you open the box, not after a sensor fails to pair.</li>
+        </ul>
+        <p>The warranty structure is the part people skip. A lifetime warranty on hardware and a lifetime subscriber warranty are two different promises: the second is tied to the subscription and, on the page's own description, includes a discount on equipment as well as coverage. If you intend to run the system without a monitoring plan, that second promise does not apply to you, and the value of the package changes accordingly.</p>
+        <h2>Privacy is a design choice, not a setting</h2>
+        <p>The page argues that more security does not have to mean less privacy, and that is a real distinction in this category. A system built around entry sensors answers the question 'did something open' without a camera pointed at the sofa. If your concern is burglary, sensors do the work; if your concern is also who is in the house, you need cameras and a different conversation about consent inside a family. Decide which of those two products you are buying before the cart, because the discount does not distinguish between them.</p>
+        <h2>Why the company leans on one number</h2>
+        <p>Three times faster agent response to threats is the kind of claim that only matters at the moment it is needed, and it is also the reason the subscription exists. A self-installed alarm without monitoring calls you; a monitored alarm calls someone who can dispatch. If you are weighing the DIY route against a professional service, that single line of copy is where the comparison actually lives, and no amount of hardware discount closes the gap.</p>
+        <blockquote><p>A security system is the only purchase in the house that is judged entirely on the night it fails. Buy the response, not the box.</p></blockquote>
+        <h2>The buying order that works</h2>
+        <p>Start with the guided route if you do not already know your openings, decide the monitoring question second, take the professional installation only if you are genuinely unsure, and leave the accessories until week two. That order keeps the 70% discount pointed at the hardware you need rather than the hardware that was on offer, and it puts the 60-day guarantee to work as the trial period it is designed to be.</p>
+        <div class="buy-block">
+            <p><a class="btn-ink" href="https://link.collabglow.com/t/f029NXggcS_bN0mEYDTD_bIJPyfeJ_bpq5ZSylJ4z6cS_bbbu9ELJ46BXE9K85V9Jjlj1VxYyA_aw6Oo6dHuZbTX7Oum5deKN1AfOn_a94mvU_c?url=https%3A%2F%2Fsimplisafe.com" target="_blank" rel="sponsored nofollow noopener">Shop SimpliSafe</a></p>
+        </div>
+        <p>The offer, the 60-day money-back guarantee, the lifetime warranties and the professional installation price starting at $124.99 are as stated on the SimpliSafe page at the time of checking. Prices and promotions change, so confirm the current terms on the site before ordering.</p>
+        <p style="font-size:13px;color:#888;">Simplisafe 的內容與價格以官網即時顯示為準（<a href="https://link.collabglow.com/t/f029NXggcS_bN0mEYDTD_bIJPyfeJ_bpq5ZSylJ4z6cS_bbbu9ELJ46BXE9K85V9Jjlj1VxYyA_aw6Oo6dHuZbTX7Oum5deKN1AfOn_a94mvU_c?url=https%3A%2F%2Fsimplisafe.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Éclat &amp; Co</h4>
+                <p>A fashion and beauty review journal for North America and Europe. Style observed, quality verified — every purchase, a considered one.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Footwear &amp; Bags</a>
+                <a href="#">Knitwear &amp; Layers</a>
+                <a href="#">Optic &amp; Accessories</a>
+                <a href="#">Beauty &amp; Skincare</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2026 Éclat &amp; Co. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+    });
+});
+</script>
+</body>
+</html>

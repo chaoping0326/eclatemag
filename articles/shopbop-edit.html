@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopbop: Reading a 1,500-Dollar Catalogue Without Buying the Wrong Thing | Éclat Magazine</title>
+    <meta name="description" content="Items on the page run from $165 to $1,500. How to use the gift edit, the app code and Prime one-day shipping so the discount lands on a piece you keep.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600;1,700&family=Jost:wght@300;400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --ivory: #FCFAF5;
+            --white: #FFFFFF;
+            --ink: #0C0C0E;
+            --cobalt: #1D3FE0;
+            --muted: #6E6E72;
+            --line: #D9D3C8;
+            --transition: all 0.35s ease;
+        }
+        ::selection { background: var(--ink); color: var(--ivory); }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--ivory);
+            color: var(--ink);
+            line-height: 1.8;
+        }
+        h1,h2,h3,h4 { font-family: 'Playfair Display', serif; font-weight: 700; }
+        .container { max-width: 1260px; margin: 0 auto; padding: 0 24px; }
+        header {
+            position: sticky; top: 0; z-index: 999;
+            background: rgba(252,250,245,0.9);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--line);
+        }
+        .nav-wrap { display: flex; justify-content: space-between; align-items: center; height: 76px; }
+        .logo {
+            font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 800;
+            color: var(--ink); text-decoration: none; letter-spacing: -0.5px;
+        }
+        .logo span { color: var(--cobalt); font-style: italic; }
+        .nav-links a {
+            color: var(--muted); text-decoration: none; margin-left: 30px;
+            font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px;
+            text-transform: uppercase; transition: var(--transition);
+        }
+        .nav-links a:hover { color: var(--cobalt); }
+        .article-wrap { max-width: 780px; margin: 70px auto; }
+        .post-meta {
+            font-family: 'Jost', sans-serif; font-size: 12px; letter-spacing: 2px;
+            text-transform: uppercase; color: var(--cobalt); margin-bottom: 24px;
+            border-bottom: 1px solid var(--line); padding-bottom: 20px;
+        }
+        .article-wrap h1 { font-size: 46px; line-height: 1.15; margin-bottom: 34px; font-weight: 800; }
+        .article-wrap h1 em { font-style: italic; color: var(--cobalt); font-weight: 600; }
+        .article-body p { font-size: 17px; color: #3A3A3E; font-weight: 300; margin-bottom: 24px; }
+        .article-body h2 { font-size: 28px; margin: 52px 0 22px; font-weight: 700; }
+        .article-body h2 em { font-style: italic; color: var(--cobalt); }
+        .pros-cons {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin: 48px 0;
+            border: 1px solid var(--line);
+        }
+        .pros, .cons { padding: 32px; }
+        .pros { border-right: 1px solid var(--line); }
+        .pros h3 { font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #2E7D32; margin-bottom: 16px; }
+        .cons h3 { font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #B3261E; margin-bottom: 16px; }
+        .pros p, .cons p { color: var(--muted); font-size: 15px; margin-bottom: 8px; font-weight: 300; }
+        .buy-block {
+            text-align: center; padding: 56px 44px;
+            background: var(--ink); color: var(--ivory); margin: 56px 0;
+        }
+        .buy-block h3 { font-size: 30px; color: var(--ivory); margin-bottom: 14px; }
+        .buy-block h3 em { font-style: italic; color: var(--white); }
+        .buy-block p { color: rgba(252,250,245,0.65); margin-bottom: 12px; font-weight: 300; }
+        .btn-ink {
+            display: inline-block; margin-top: 18px; padding: 15px 42px;
+            background: var(--cobalt); color: #fff; text-decoration: none;
+            font-family: 'Jost', sans-serif; font-weight: 500; letter-spacing: 2px;
+            text-transform: uppercase; font-size: 13px; transition: var(--transition);
+        }
+        .btn-ink:hover { background: var(--white); color: var(--ink); }
+        .related-posts { margin-top: 70px; }
+        .related-posts h2 { font-size: 28px; margin-bottom: 26px; }
+        .related-posts a {
+            color: var(--ink); text-decoration: none; display: block; margin-bottom: 10px;
+            font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase;
+            transition: var(--transition);
+        }
+        .related-posts a:hover { color: var(--cobalt); }
+        footer {
+            background: var(--ivory); border-top: 1px solid var(--line);
+            padding: 56px 0 30px; margin-top: 80px;
+        }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 44px; }
+        .footer-col h4 { font-size: 13px; font-family: 'Jost', sans-serif; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 18px; }
+        .footer-col p { color: var(--muted); font-size: 14px; font-weight: 300; }
+        .footer-col a { display: block; color: var(--muted); text-decoration: none; margin-bottom: 10px; font-size: 14px; transition: var(--transition); }
+        .footer-col a:hover { color: var(--cobalt); }
+        .copyright {
+            text-align: center; font-family: 'Jost', sans-serif; font-size: 12px;
+            letter-spacing: 2px; text-transform: uppercase; color: var(--muted);
+            padding-top: 22px; border-top: 1px solid var(--line);
+        }
+        @media(max-width:768px){ .pros-cons{grid-template-columns:1fr;} .pros{border-right:none;border-bottom:1px solid var(--line);} .footer-grid{grid-template-columns:1fr 1fr;} .article-wrap h1{font-size:34px;} }
+        @media(max-width:600px){ .footer-grid{grid-template-columns:1fr;} .nav-links{display:none;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Éclat<span>&amp;</span>Co</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">The Edit</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published — Sep 6, 2026 · Fashion</div>
+    <h1>Shopbop: Reading a 1,500-Dollar Catalogue Without Buying the Wrong Thing</h1>
+
+    <div class="article-body">
+        <p>The price list on the Shopbop homepage is the most useful thing on it: items appear at $165, $298, $350, $478, $490, $495, $498, $650, $775, $950, $1,100 and $1,500. Half of those figures sit inside a single $200 band, which tells you the site is not really a ladder from cheap to expensive — it is one crowded middle with a thin tail at each end. Understanding that shape is more valuable than any style edit, because it decides where a discount actually helps.</p>
+        <h2>What the $298-to-$498 cluster means for a basket</h2>
+        <p>When six of twelve featured prices fall in the same band, the band is where the merchandising pressure lives. That is good news for a buyer: it is the part of the catalogue with the most competition, the most rotation and the most marksdowns. It is also where the one-day shipping promise does the most work, because a mid-priced piece is the kind of purchase you want to wear this week rather than next month. The two ends of the list behave differently — the $165 entry point is often the piece you add to reach a threshold, and the $1,100 to $1,500 items are the ones that should never be bought in a hurry, since a return there is a real logistical event.</p>
+        <h2>Three routes to a smaller total, and what each one costs</h2>
+        <table>
+            <thead><tr><th>Route</th><th>What it actually gives you</th><th>When it pays</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>App first order, code APP15</td><td>15% off the first order placed in the app</td><td>When the basket is already decided</td></tr>
+            <tr>
+            <td>Email sign-up promotion</td><td>A signup offer delivered to the mailing list</td><td>Before your first order, never after</td></tr>
+            <tr>
+            <td>Free one-day Prime shipping</td><td>One-day delivery plus access to Prime-only promotions</td><td>When timing matters more than the discount</td></tr>
+            <tr>
+            <td>The Gift Shop edit</td><td>A pre-filtered selection rather than a search</td><td>When you do not know the brand yet</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://link.collabglow.com/t/07b3iFC48NA2QQxsk94s6bPZeabKC9HD4UJJA9AYd2IYFVqPRR0E_a5LUfoKkNKXL3_budBZ33Q7PxToEdGjqRVJ9DQxOplBAoyMI94s8_c?url=https%3A%2F%2Fwww.shopbop.com" target="_blank" rel="sponsored nofollow noopener">Shop Shopbop</a>.</p>
+        <p>The app code is the only one of the four that changes the arithmetic directly, and it is explicitly a first-order offer, so it is worth more on a large basket than a small one: <strong>15% of $495 is $74.25</strong>, and 15% of $165 is $24.75. If you have never ordered, decide what you want before you install anything, then place the whole basket through the app in one go. Splitting the order to test the sizing burns the code on the smaller half.</p>
+        <h2>The gift edit is a filter, not a shelf</h2>
+        <p>A curated gift section solves a specific problem — you need something for someone whose taste you only half know — and it solves it by removing choice rather than by adding it. Used properly, it is the fastest way to find a piece in the $165 to $350 range that reads as considered. Used badly, it becomes a place to buy a $495 item for a person who would have been delighted by the $165 one. The edit is also a useful signal about the season: what a retailer puts in front of gift buyers is what it believes is safe, and safe is exactly what you want when you are buying blind.</p>
+        <h2>Six checks before you commit to a size</h2>
+        <ul>
+            <li>Read the measurement table for the specific brand, because a multi-brand site does not cut to one fit.</li>
+            <li>Check whether the piece is final sale, which removes both the return and the reason to gamble.</li>
+            <li>Confirm the return window before ordering two sizes of the same item.</li>
+            <li>Look at whether the one-day shipping applies to the item you chose or only to the category.</li>
+            <li>Check the currency and any import charge shown at checkout, since the listed price is not always the total.</li>
+            <li>Save the item rather than the search result — a sold-out size does not come back in a restock.</li>
+        </ul>
+        <p>The multi-brand problem is the one that catches people. Two dresses priced within $20 of each other can come from houses that size differently, so the site's own chart is the only number worth trusting, and it lives on the product page rather than in the general help section. Measure a garment you already own, flat, and compare it to that chart.</p>
+        <h2>Where the one-day promise is worth paying for</h2>
+        <p>Fast shipping is a benefit you should spend on the right occasions. A dress for a date you already have in the diary, a replacement for something that failed, a gift whose date is fixed — all three justify it. A coat bought in October for a winter that starts in December does not, and neither does a piece you are still deciding about. The pattern to watch is buying speed to compensate for a late decision; that is the most expensive habit in online fashion, because it turns a delivery upgrade into a reason not to return something.</p>
+        <h2>What to skip</h2>
+        <p>Skip anything at the top of the price range that you have not seen in two different photographs, because a $1,100 piece photographed once is a promise rather than a product. Skip the second colour of a piece you have not yet worn once. Skip accessories added purely to cross a shipping threshold — a $165 scarf bought to save $0 in delivery is the most common arithmetic error on sites like this one. And skip buying from a wish list compiled before you knew your size on this site.</p>
+        <blockquote><p>On a multi-brand site the discount is decided at checkout, but the cost per wear is decided by the size chart you did not read.</p></blockquote>
+        <h2>How to build a basket that survives the season</h2>
+        <p>Buy in pairs of purpose: one piece that solves the next four weeks, one that solves the next four years. Everything else in the basket should be justified by the first two. That rule keeps the crowded $298-to-$498 band from turning into three similar purchases, and it keeps the 15% first-order code pointed at things you will actually wear. The test at the end of the basket is simple: if you removed the discount, would you still check out? If the answer is no, the discount is the only reason for the order, and the order is the wrong shape.</p>
+        <div class="buy-block">
+            <p><a class="btn-ink" href="https://link.collabglow.com/t/07b3iFC48NA2QQxsk94s6bPZeabKC9HD4UJJA9AYd2IYFVqPRR0E_a5LUfoKkNKXL3_budBZ33Q7PxToEdGjqRVJ9DQxOplBAoyMI94s8_c?url=https%3A%2F%2Fwww.shopbop.com" target="_blank" rel="sponsored nofollow noopener">Shop Shopbop</a></p>
+        </div>
+        <p>Prices quoted are those shown on the Shopbop homepage at the time of checking, in US dollars, and the promotions described — the APP15 first app order, the email signup offer and free one-day Prime shipping — are as stated on the page. Offers change and some are restricted by region, so confirm the terms at checkout.</p>
+        <p style="font-size:13px;color:#888;">Shopbop 的內容與價格以官網即時顯示為準（<a href="https://link.collabglow.com/t/07b3iFC48NA2QQxsk94s6bPZeabKC9HD4UJJA9AYd2IYFVqPRR0E_a5LUfoKkNKXL3_budBZ33Q7PxToEdGjqRVJ9DQxOplBAoyMI94s8_c?url=https%3A%2F%2Fwww.shopbop.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Éclat &amp; Co</h4>
+                <p>A fashion and beauty review journal for North America and Europe. Style observed, quality verified — every purchase, a considered one.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Footwear &amp; Bags</a>
+                <a href="#">Knitwear &amp; Layers</a>
+                <a href="#">Optic &amp; Accessories</a>
+                <a href="#">Beauty &amp; Skincare</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2026 Éclat &amp; Co. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+    });
+});
+</script>
+</body>
+</html>

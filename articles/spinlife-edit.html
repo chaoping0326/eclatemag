@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpinLife: Matching a Mobility Product to the Room It Has to Live In | Éclat Magazine</title>
+    <meta name="description" content="Power chairs, scooters, ultralight manual chairs, patient lifts and beds — how to narrow the SpinLife catalogue before you ever compare a specification.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600;1,700&family=Jost:wght@300;400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --ivory: #FCFAF5;
+            --white: #FFFFFF;
+            --ink: #0C0C0E;
+            --cobalt: #1D3FE0;
+            --muted: #6E6E72;
+            --line: #D9D3C8;
+            --transition: all 0.35s ease;
+        }
+        ::selection { background: var(--ink); color: var(--ivory); }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--ivory);
+            color: var(--ink);
+            line-height: 1.8;
+        }
+        h1,h2,h3,h4 { font-family: 'Playfair Display', serif; font-weight: 700; }
+        .container { max-width: 1260px; margin: 0 auto; padding: 0 24px; }
+        header {
+            position: sticky; top: 0; z-index: 999;
+            background: rgba(252,250,245,0.9);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--line);
+        }
+        .nav-wrap { display: flex; justify-content: space-between; align-items: center; height: 76px; }
+        .logo {
+            font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 800;
+            color: var(--ink); text-decoration: none; letter-spacing: -0.5px;
+        }
+        .logo span { color: var(--cobalt); font-style: italic; }
+        .nav-links a {
+            color: var(--muted); text-decoration: none; margin-left: 30px;
+            font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px;
+            text-transform: uppercase; transition: var(--transition);
+        }
+        .nav-links a:hover { color: var(--cobalt); }
+        .article-wrap { max-width: 780px; margin: 70px auto; }
+        .post-meta {
+            font-family: 'Jost', sans-serif; font-size: 12px; letter-spacing: 2px;
+            text-transform: uppercase; color: var(--cobalt); margin-bottom: 24px;
+            border-bottom: 1px solid var(--line); padding-bottom: 20px;
+        }
+        .article-wrap h1 { font-size: 46px; line-height: 1.15; margin-bottom: 34px; font-weight: 800; }
+        .article-wrap h1 em { font-style: italic; color: var(--cobalt); font-weight: 600; }
+        .article-body p { font-size: 17px; color: #3A3A3E; font-weight: 300; margin-bottom: 24px; }
+        .article-body h2 { font-size: 28px; margin: 52px 0 22px; font-weight: 700; }
+        .article-body h2 em { font-style: italic; color: var(--cobalt); }
+        .pros-cons {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin: 48px 0;
+            border: 1px solid var(--line);
+        }
+        .pros, .cons { padding: 32px; }
+        .pros { border-right: 1px solid var(--line); }
+        .pros h3 { font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #2E7D32; margin-bottom: 16px; }
+        .cons h3 { font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #B3261E; margin-bottom: 16px; }
+        .pros p, .cons p { color: var(--muted); font-size: 15px; margin-bottom: 8px; font-weight: 300; }
+        .buy-block {
+            text-align: center; padding: 56px 44px;
+            background: var(--ink); color: var(--ivory); margin: 56px 0;
+        }
+        .buy-block h3 { font-size: 30px; color: var(--ivory); margin-bottom: 14px; }
+        .buy-block h3 em { font-style: italic; color: var(--white); }
+        .buy-block p { color: rgba(252,250,245,0.65); margin-bottom: 12px; font-weight: 300; }
+        .btn-ink {
+            display: inline-block; margin-top: 18px; padding: 15px 42px;
+            background: var(--cobalt); color: #fff; text-decoration: none;
+            font-family: 'Jost', sans-serif; font-weight: 500; letter-spacing: 2px;
+            text-transform: uppercase; font-size: 13px; transition: var(--transition);
+        }
+        .btn-ink:hover { background: var(--white); color: var(--ink); }
+        .related-posts { margin-top: 70px; }
+        .related-posts h2 { font-size: 28px; margin-bottom: 26px; }
+        .related-posts a {
+            color: var(--ink); text-decoration: none; display: block; margin-bottom: 10px;
+            font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase;
+            transition: var(--transition);
+        }
+        .related-posts a:hover { color: var(--cobalt); }
+        footer {
+            background: var(--ivory); border-top: 1px solid var(--line);
+            padding: 56px 0 30px; margin-top: 80px;
+        }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 44px; }
+        .footer-col h4 { font-size: 13px; font-family: 'Jost', sans-serif; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 18px; }
+        .footer-col p { color: var(--muted); font-size: 14px; font-weight: 300; }
+        .footer-col a { display: block; color: var(--muted); text-decoration: none; margin-bottom: 10px; font-size: 14px; transition: var(--transition); }
+        .footer-col a:hover { color: var(--cobalt); }
+        .copyright {
+            text-align: center; font-family: 'Jost', sans-serif; font-size: 12px;
+            letter-spacing: 2px; text-transform: uppercase; color: var(--muted);
+            padding-top: 22px; border-top: 1px solid var(--line);
+        }
+        @media(max-width:768px){ .pros-cons{grid-template-columns:1fr;} .pros{border-right:none;border-bottom:1px solid var(--line);} .footer-grid{grid-template-columns:1fr 1fr;} .article-wrap h1{font-size:34px;} }
+        @media(max-width:600px){ .footer-grid{grid-template-columns:1fr;} .nav-links{display:none;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Éclat<span>&amp;</span>Co</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">The Edit</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published — Sep 2, 2026 · Lifestyle</div>
+    <h1>SpinLife: Matching a Mobility Product to the Room It Has to Live In</h1>
+
+    <div class="article-body">
+        <p>Mobility equipment is the one category where the wrong purchase is not a disappointment but a daily obstacle. A scooter that will not fit through a bathroom door, a power chair that cannot be lifted into a car, a bed whose height makes a hoist impossible — all three are sold in the same catalogue and all three are decided by measurements, not by features. SpinLife lists wheelchairs, mobility scooters and more; the fastest way through that list is to start with the building rather than the product.</p>
+        <h2>Measure the building before you read a spec sheet</h2>
+        <p>Four numbers decide most of the catalogue: the narrowest doorway on the route the user actually takes, the hallway width, the height of the front-door threshold, and the turning space in the bathroom. A product's width and turning radius either fit those numbers or they do not, and no amount of range or battery capacity compensates for a chair that cannot enter the room it is needed in. This is where most returns begin: <strong>the equipment was right, the house was not measured</strong>.</p>
+        <h2>The catalogue, grouped by what it replaces</h2>
+        <table>
+            <thead><tr><th>Category</th><th>Names listed on the page</th><th>Decide this first</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Power chairs</td><td>Jazzy Ultra Light, Jazzy Air 2</td><td>Car transport, and by whom</td></tr>
+            <tr>
+            <td>Scooters, four-wheel</td><td>Buzzaround EX 4W, Pursuit 2, Baja Wrangler 2</td><td>Distance versus indoor turning</td></tr>
+            <tr>
+            <td>Scooters, travel</td><td>Go Go Elite Traveller 3</td><td>Must it break down into a boot</td></tr>
+            <tr>
+            <td>Personal mobility</td><td>Whill C2</td><td>Indoor use most of the day</td></tr>
+            <tr>
+            <td>Ultralight manual chairs</td><td>TiLite Z, Helio A6</td><td>Who propels it</td></tr>
+            <tr>
+            <td>Seating and positioning</td><td>Cloud PR 519 with Twilight</td><td>Pressure care assessment</td></tr>
+            <tr>
+            <td>Patient lifts</td><td>Hoyer Advance-E Professional Patient Lift</td><td>Ceiling or floor, carer's strength</td></tr>
+            <tr>
+            <td>Beds</td><td>185 Hi Low Bed</td><td>Height range against hoist and carer</td></tr>
+            <tr>
+            <td>Lift chairs</td><td>VivaLift! Ultra</td><td>Depth when fully reclined</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://link.collabglow.com/t/a7c78AkZWzKEJ0QUlOwqUXh9L9LoW_aBUK8gpsqG14o65QiWPUV3UbtwInzX1UHUNksBPfNLdqMbITkBS2NfIQW1BjjTpeQOBhWmmWCJZ?url=https%3A%2F%2Fwww.spinlife.com" target="_blank" rel="sponsored nofollow noopener">Shop Spinlife</a>.</p>
+        <p>Two rows in that table are bought for a different reason than the rest. The seating and the patient lift are not mobility products, they are care equipment: they are chosen with an assessor, and the consequence of getting them wrong is a pressure injury or a carer's back. If either of those is what you actually need, stop shopping and arrange the assessment first. The other seven rows are consumer decisions you can research yourself, provided you bring the measurements.</p>
+        <h2>Scooter or power chair is a transport question</h2>
+        <p>Both come with a battery and a motor; the difference is how they travel. A scooter with a tiller is straightforward to drive outdoors and awkward to take anywhere, because it needs a ramp or a van. A power chair is easier to manoeuvre indoors and, in the travel segment, easier to dismantle into a car boot. If the user never leaves a two-mile radius and the route includes a pavement, a four-wheel scooter is the simpler machine. If the day includes a car, a shop and a bathroom, the chair is the better shape, even if it costs more.</p>
+        <h2>Six things to confirm before you order</h2>
+        <ul>
+            <li>That the product width clears your narrowest door by a comfortable margin, not by a centimetre.</li>
+            <li>That the weight capacity is above the user's weight with room to spare, not at the limit.</li>
+            <li>That the battery type and charging routine fit the place it will be charged overnight.</li>
+            <li>That the seat-to-floor height suits the surfaces at home and the table the user eats at.</li>
+            <li>That spare parts and servicing are available where you live, because a mobility product is a maintainable machine.</li>
+            <li>That the return policy covers a machine that has been assembled, since assembled is how you discover it does not fit.</li>
+        </ul>
+        <p>The last point is the one people learn too late. Equipment that has been outside is rarely returnable in the same condition, so the trial happens in your hallway on day one, not in the garden on day twenty. Set the machine up, drive it to the bathroom, turn it, and take it back out before you bin the packaging.</p>
+        <h2>Ultralight manual chairs are a different purchase again</h2>
+        <p>A TiLite Z or a Helio A6 is chosen by weight and by configuration rather than by features, and the configuration is the expensive part: axle position, seat depth, back angle and wheel choice change how the chair behaves more than the frame material does. If the user self-propels, a lighter chair with a good fit is worth more than a heavier chair with more adjustment. If someone else pushes, weight matters less and folding matters more. Answer that question before you look at the frames.</p>
+        <h2>Beds and lift chairs: the carer is the user too</h2>
+        <p>A hi-low bed and a lift chair are bought for two people at once. The height range has to match the carer's working height as well as the occupant's comfort, and the space in front of the chair has to accommodate it fully reclined, which is usually more than people have measured. Both are furniture-sized decisions with medical consequences, so the room plan comes first and the product list second.</p>
+        <blockquote><p>In mobility equipment the specification is not what the machine can do. It is what the house allows and what the carer can manage on a bad day.</p></blockquote>
+        <h2>How to use the site's own shortlist</h2>
+        <p>The trending section is a reasonable starting point only if you treat it as a shortlist to test against your measurements. Note the names there, check each against your door width and turning space, and discard the ones that fail before you read a review. Prices are set per product page rather than on the homepage, so confirm the figure for your exact configuration — width, seat, battery — before you commit, because two versions of one model can be far apart.</p>
+        <h2>What not to buy</h2>
+        <p>Do not buy a scooter as a first mobility purchase if the user has not yet been assessed, because the assessment often changes the category. Do not buy the largest battery for a route that never exceeds a mile. Do not buy a travel scooter for daily outdoor use, or a four-wheel scooter for a flat with a narrow hall. And do not buy a patient lift or a pressure-care cushion from a shopping page without an assessor involved: those two purchases are where saving money is most expensive.</p>
+        <div class="buy-block">
+            <p><a class="btn-ink" href="https://link.collabglow.com/t/a7c78AkZWzKEJ0QUlOwqUXh9L9LoW_aBUK8gpsqG14o65QiWPUV3UbtwInzX1UHUNksBPfNLdqMbITkBS2NfIQW1BjjTpeQOBhWmmWCJZ?url=https%3A%2F%2Fwww.spinlife.com" target="_blank" rel="sponsored nofollow noopener">Browse SpinLife</a></p>
+        </div>
+        <p>The product names above are those listed in the SpinLife trending selection at the time of checking, and the site describes itself as covering wheelchairs, mobility scooters and more. Specifications, configurations and prices are set per product page and change, so confirm the details for your exact configuration before ordering.</p>
+        <p style="font-size:13px;color:#888;">Spinlife 的內容與價格以官網即時顯示為準（<a href="https://link.collabglow.com/t/a7c78AkZWzKEJ0QUlOwqUXh9L9LoW_aBUK8gpsqG14o65QiWPUV3UbtwInzX1UHUNksBPfNLdqMbITkBS2NfIQW1BjjTpeQOBhWmmWCJZ?url=https%3A%2F%2Fwww.spinlife.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Éclat &amp; Co</h4>
+                <p>A fashion and beauty review journal for North America and Europe. Style observed, quality verified — every purchase, a considered one.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Footwear &amp; Bags</a>
+                <a href="#">Knitwear &amp; Layers</a>
+                <a href="#">Optic &amp; Accessories</a>
+                <a href="#">Beauty &amp; Skincare</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2026 Éclat &amp; Co. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+    });
+});
+</script>
+</body>
+</html>

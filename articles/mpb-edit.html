@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MPB: die Zustandsnote entscheidet, nicht der Preis | Éclat Magazine</title>
+    <meta name="description" content="Bei MPB trägt jedes Angebot eine kosmetische Zustandsnote, von „Like new“ bis „Heavily used“. Welche Stufe sich lohnt und warum Objektive zuerst kommen.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600;1,700&family=Jost:wght@300;400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --ivory: #FCFAF5;
+            --white: #FFFFFF;
+            --ink: #0C0C0E;
+            --cobalt: #1D3FE0;
+            --muted: #6E6E72;
+            --line: #D9D3C8;
+            --transition: all 0.35s ease;
+        }
+        ::selection { background: var(--ink); color: var(--ivory); }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--ivory);
+            color: var(--ink);
+            line-height: 1.8;
+        }
+        h1,h2,h3,h4 { font-family: 'Playfair Display', serif; font-weight: 700; }
+        .container { max-width: 1260px; margin: 0 auto; padding: 0 24px; }
+        header {
+            position: sticky; top: 0; z-index: 999;
+            background: rgba(252,250,245,0.9);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--line);
+        }
+        .nav-wrap { display: flex; justify-content: space-between; align-items: center; height: 76px; }
+        .logo {
+            font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 800;
+            color: var(--ink); text-decoration: none; letter-spacing: -0.5px;
+        }
+        .logo span { color: var(--cobalt); font-style: italic; }
+        .nav-links a {
+            color: var(--muted); text-decoration: none; margin-left: 30px;
+            font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px;
+            text-transform: uppercase; transition: var(--transition);
+        }
+        .nav-links a:hover { color: var(--cobalt); }
+        .article-wrap { max-width: 780px; margin: 70px auto; }
+        .post-meta {
+            font-family: 'Jost', sans-serif; font-size: 12px; letter-spacing: 2px;
+            text-transform: uppercase; color: var(--cobalt); margin-bottom: 24px;
+            border-bottom: 1px solid var(--line); padding-bottom: 20px;
+        }
+        .article-wrap h1 { font-size: 46px; line-height: 1.15; margin-bottom: 34px; font-weight: 800; }
+        .article-wrap h1 em { font-style: italic; color: var(--cobalt); font-weight: 600; }
+        .article-body p { font-size: 17px; color: #3A3A3E; font-weight: 300; margin-bottom: 24px; }
+        .article-body h2 { font-size: 28px; margin: 52px 0 22px; font-weight: 700; }
+        .article-body h2 em { font-style: italic; color: var(--cobalt); }
+        .pros-cons {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin: 48px 0;
+            border: 1px solid var(--line);
+        }
+        .pros, .cons { padding: 32px; }
+        .pros { border-right: 1px solid var(--line); }
+        .pros h3 { font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #2E7D32; margin-bottom: 16px; }
+        .cons h3 { font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #B3261E; margin-bottom: 16px; }
+        .pros p, .cons p { color: var(--muted); font-size: 15px; margin-bottom: 8px; font-weight: 300; }
+        .buy-block {
+            text-align: center; padding: 56px 44px;
+            background: var(--ink); color: var(--ivory); margin: 56px 0;
+        }
+        .buy-block h3 { font-size: 30px; color: var(--ivory); margin-bottom: 14px; }
+        .buy-block h3 em { font-style: italic; color: var(--white); }
+        .buy-block p { color: rgba(252,250,245,0.65); margin-bottom: 12px; font-weight: 300; }
+        .btn-ink {
+            display: inline-block; margin-top: 18px; padding: 15px 42px;
+            background: var(--cobalt); color: #fff; text-decoration: none;
+            font-family: 'Jost', sans-serif; font-weight: 500; letter-spacing: 2px;
+            text-transform: uppercase; font-size: 13px; transition: var(--transition);
+        }
+        .btn-ink:hover { background: var(--white); color: var(--ink); }
+        .related-posts { margin-top: 70px; }
+        .related-posts h2 { font-size: 28px; margin-bottom: 26px; }
+        .related-posts a {
+            color: var(--ink); text-decoration: none; display: block; margin-bottom: 10px;
+            font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase;
+            transition: var(--transition);
+        }
+        .related-posts a:hover { color: var(--cobalt); }
+        footer {
+            background: var(--ivory); border-top: 1px solid var(--line);
+            padding: 56px 0 30px; margin-top: 80px;
+        }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 44px; }
+        .footer-col h4 { font-size: 13px; font-family: 'Jost', sans-serif; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 18px; }
+        .footer-col p { color: var(--muted); font-size: 14px; font-weight: 300; }
+        .footer-col a { display: block; color: var(--muted); text-decoration: none; margin-bottom: 10px; font-size: 14px; transition: var(--transition); }
+        .footer-col a:hover { color: var(--cobalt); }
+        .copyright {
+            text-align: center; font-family: 'Jost', sans-serif; font-size: 12px;
+            letter-spacing: 2px; text-transform: uppercase; color: var(--muted);
+            padding-top: 22px; border-top: 1px solid var(--line);
+        }
+        @media(max-width:768px){ .pros-cons{grid-template-columns:1fr;} .pros{border-right:none;border-bottom:1px solid var(--line);} .footer-grid{grid-template-columns:1fr 1fr;} .article-wrap h1{font-size:34px;} }
+        @media(max-width:600px){ .footer-grid{grid-template-columns:1fr;} .nav-links{display:none;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Éclat<span>&amp;</span>Co</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">The Edit</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published — Nov 1, 2026 · Cameras</div>
+    <h1>MPB: die Zustandsnote entscheidet, nicht der Preis</h1>
+
+    <div class="article-body">
+        <p>Wer bei MPB eine Kamera sucht, sortiert zuerst nach Preis und liest die Zustandsnote zuletzt. Genau umgekehrt ist es richtig. Auf der Plattform trägt jedes Angebot eine eigene Zeile mit der kosmetischen Einstufung, und diese Zeile erklärt, warum zwei Sony Alpha A7 III nicht dasselbe kosten und warum ein 85-Millimeter-Objektiv für 494 Dollar neben einem anderen 85-Millimeter-Objektiv für 249 Dollar steht. Die Note ist keine Fußnote, sie ist die eigentliche Preisspalte.</p>
+        <h2>Die Skala beschreibt den Zustand, nicht das Alter</h2>
+        <p>MPB führt fünf Stufen: <strong>Like new</strong>, <strong>Excellent</strong>, <strong>Good</strong>, <strong>Well used</strong> und <strong>Heavily used</strong>. Wichtig ist, worauf sich diese Stufen beziehen: auf den kosmetischen Zustand des Gehäuses und der Optik, nicht auf das Baujahr und nicht auf die Auslösungen. Ein „Excellent“-Gehäuse kann deutlich älter sein als ein „Good“-Gehäuse, und für die Bildqualität ist das oft irrelevant. Für den Wiederverkauf ist es das nicht. Wer in drei Jahren wieder verkaufen will, zahlt den Aufpreis für die bessere Stufe heute und bekommt ihn später teilweise zurück.</p>
+        <h2>Was die Stufen im Katalog kosten</h2>
+        <table>
+            <thead><tr><th>Stufe</th><th>Beispiel aus dem Katalog</th><th>Preis</th><th>Für wen</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Like new</td><td>Canon RF 85 mm f/2 Macro IS STM</td><td>494 $</td><td>wer neu kaufen würde und den Aufpreis für Optik ohne Spuren akzeptiert</td></tr>
+            <tr>
+            <td>Like new</td><td>Fujifilm XC 13-33 mm f/3.5-6.3 OIS</td><td>229 $</td><td>Einsteiger-Zoom ohne Risiko, oft günstiger als der Body-Kauf</td></tr>
+            <tr>
+            <td>Excellent</td><td>Nikon NIKKOR Z 24-70 mm f/4 S</td><td>424 $</td><td>das Standardzoom für Z-Bodys, hier der vernünftige Kompromiss</td></tr>
+            <tr>
+            <td>Excellent</td><td>Canon EF 50 mm f/1.8 STM</td><td>110 $</td><td>die günstigste Festbrennweite im Katalog, ideal als Test</td></tr>
+            <tr>
+            <td>Good</td><td>Tamron 17-70 mm f/2.8 Di III-A VC RXD</td><td>544 $</td><td>wer die Lichtstärke will und Spuren am Tubus verzeiht</td></tr>
+            <tr>
+            <td>Well used</td><td>Tokina 12-24 mm f/4 AT-X Pro DX</td><td>61 $</td><td>wer ein Weitwinkel zum Ausprobieren sucht, nicht zum Angeben</td></tr>
+            <tr>
+            <td>Heavily used</td><td>Sony Alpha A7 III</td><td>679 $</td><td>wer Vollformat will und den Body ohnehin nur als Werkzeug sieht</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://link.collabglow.com/t/7378ZTdUTeeoePZy_aUC9SGRTUGVk6jzkh2ri1NVmr_bQMo5baGKiSbuBi6v8x8kM4kJVaufnW6RrQoHJI36fqG7VFrTwUjE5aMxKLVcDg?url=https%3A%2F%2Fwww.mpb.com%2Fde-de%2F" target="_blank" rel="sponsored nofollow noopener">Shop Mpb</a>.</p>
+        <h2>Erst das Objektiv, dann das Gehäuse</h2>
+        <p>Die Preisbeispiele zeigen ein Muster, das beim Gebrauchtkauf fast immer gilt: Der Body verliert schneller an Wert als das Objektiv, und ein gutes Objektiv überlebt zwei oder drei Gehäuse. Wer 679 Dollar für eine „Heavily used“ A7 III ausgibt und dann am Objektiv spart, hat an der falschen Stelle gespart. Umgekehrt ist der Einstieg über eine Festbrennweite für 110 Dollar der ehrlichste Test, ob Vollformat oder APS-C überhaupt zu deiner Fotografie passt: 110 Dollar sind ein günstigerer Test als jeder Mietpreis.</p>
+        <h2>4.719 Artikel pro Woche sind ein Argument fürs Warten</h2>
+        <p>Auf der Startseite steht eine Zahl, die den Charakter der Plattform erklärt: In der letzten Woche sind 4.719 Teile hinzugekommen. Das ist keine Marketingzahl, sondern eine Aussage über Verfügbarkeit — das Angebot ist groß genug, dass Warten eine echte Option ist. Wer ein bestimmtes Objektiv sucht, muss nicht die erstbeste Stufe nehmen, sondern kann auf die nächste Lieferung warten und dann zwischen zwei Zuständen derselben Optik wählen. Genau diese Wahl ist der Vorteil gegenüber dem Neukauf, wo es nur einen Preis gibt.</p>
+        <h2>Verkaufen und eintauschen</h2>
+        <p>MPB ist ausdrücklich als Kaufen, Verkaufen und Eintauschen aufgebaut, mit einem eigenen Bereich für Sell or trade. Für die Rechnung ist das der zweite Hebel: Wer ein Objektiv besitzt, das er nicht mehr nutzt, kann es gegen einen Teil des Kaufpreises stellen, statt es separat zu verkaufen und auf die Auszahlung zu warten. Der Tausch ist bequemer, der Einzelverkauf bringt in der Regel mehr. Wer den maximalen Betrag will, verkauft getrennt; wer den Aufwand scheut, tauscht. Beides ist legitim, nur nicht dasselbe.</p>
+        <h2>Vertrauen ist hier eine Zahl</h2>
+        <p>Auf der Seite steht eine Trustpilot-Bewertung von 4,7 von 5 mit dem Prädikat „Excellent“. Eine solche Note ersetzt keine Prüfung des einzelnen Artikels, aber sie sagt etwas über die Reklamationsabwicklung, und die ist beim Gebrauchtkauf der eigentliche Knackpunkt. Zusätzlich betreibt die Plattform eigene Ratgeber, etwa zu kompakten Reisekameras, zur Ricoh GR IVx oder zu EDC-Kameras. Wer vor dem Kauf zwei dieser Beiträge liest, weiß meist genauer, welche Brennweite er tatsächlich braucht — und kauft dann eine Optik statt drei.</p>
+        <h2>Beim Body zählt die Funktion, beim Objektiv die Optik</h2>
+        <p>Die Zustandsnote bewertet bei beiden dasselbe, nämlich das Äußere — und genau deshalb darf man sie bei beiden unterschiedlich streng lesen. Ein Kratzer am Gehäuse einer A7 III ändert kein Bild, ein Kratzer auf der Frontlinse eines 85-Millimeter-Objektivs sehr wohl. Beim Body ist die niedrigere Stufe deshalb der bessere Deal, beim Objektiv die höhere. Wer diese eine Regel beherzigt, kann bei gleichem Budget eine Stufe besser einkaufen, als wenn er überall die gleiche Note verlangt.</p>
+        <h2>Der Zustand wirkt auf beiden Seiten des Geschäfts</h2>
+        <p>Weil MPB auch ankauft, ist die Note keine Einbahnstraße: Was du heute als „Well used“ günstig kaufst, wird beim späteren Tausch auch als „Well used“ bewertet. Der Preisvorteil beim Kauf ist also teilweise nur geliehen. Wer ein Objektiv als Dauerbesitz plant, kann getrost die günstigere Stufe nehmen; wer es in zwei Jahren wieder abgeben will, fährt mit „Like new“ oder „Excellent“ unterm Strich oft besser, weil der Aufpreis beim Verkauf teilweise zurückkommt.</p>
+        <h2>Sechs Prüfungen vor dem Kauf</h2>
+        <ul>
+            <li>Lies die Zustandsnote vor dem Preis und entscheide, welche Stufe für dich akzeptabel ist.</li>
+            <li>Vergleiche zwei Zustände derselben Optik, statt zwei verschiedene Optiken zu vergleichen.</li>
+            <li>Kaufe das Objektiv zuerst und den Body danach — der Body verliert schneller an Wert.</li>
+            <li>Nutze die wöchentliche Neuzugangsmenge: Warten ist bei 4.719 Teilen pro Woche eine realistische Strategie.</li>
+            <li>Prüfe den Tausch gegen den Einzelverkauf, bevor du dich für eine der beiden Varianten entscheidest.</li>
+            <li>Lies einen der Kit-Guides, wenn du bei der Brennweite unsicher bist — das ist billiger als der Fehlkauf.</li>
+        </ul>
+        <blockquote><p>Gebrauchtkauf ist kein Preisvergleich. Es ist die Entscheidung, wie viele Spuren du an einem Gehäuse akzeptierst, das du ohnehin benutzt.</p></blockquote>
+        <h2>Die Reihenfolge, die Geld spart</h2>
+        <p>Lege zuerst die Brennweite fest, dann die Zustandsstufe, dann den Preis. Suche zwei Angebote derselben Optik in unterschiedlichen Stufen und entscheide anhand der Frage, ob du das Teil in zwei Jahren wieder verkaufst. Wenn ja, kaufe die bessere Stufe. Wenn nein, kaufe die günstigere und stecke die Differenz in ein zweites Objektiv. Und wenn ein vorhandenes Objektiv ungenutzt im Schrank liegt, kläre vor der Bestellung, ob der Tausch es sinnvoll verrechnet — das ist der einzige Rabatt, den diese Plattform wirklich vergibt.</p>
+        <div class="buy-block">
+            <p><a class="btn-ink" href="https://link.collabglow.com/t/7378ZTdUTeeoePZy_aUC9SGRTUGVk6jzkh2ri1NVmr_bQMo5baGKiSbuBi6v8x8kM4kJVaufnW6RrQoHJI36fqG7VFrTwUjE5aMxKLVcDg?url=https%3A%2F%2Fwww.mpb.com%2Fde-de%2F" target="_blank" rel="sponsored nofollow noopener">Zum Shop</a></p>
+        </div>
+        <p>Preise und Zustandsnoten sind Momentaufnahmen des Katalogs; die Plattform listet pro Woche Tausende neue Teile. Prüfe deshalb am Angebot selbst, welche Stufe und welcher Preis zum Zeitpunkt der Bestellung gelten.</p>
+        <p style="font-size:13px;color:#888;">Mpb 的內容與價格以官網即時顯示為準（<a href="https://link.collabglow.com/t/7378ZTdUTeeoePZy_aUC9SGRTUGVk6jzkh2ri1NVmr_bQMo5baGKiSbuBi6v8x8kM4kJVaufnW6RrQoHJI36fqG7VFrTwUjE5aMxKLVcDg?url=https%3A%2F%2Fwww.mpb.com%2Fde-de%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Éclat &amp; Co</h4>
+                <p>A fashion and beauty review journal for North America and Europe. Style observed, quality verified — every purchase, a considered one.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Footwear &amp; Bags</a>
+                <a href="#">Knitwear &amp; Layers</a>
+                <a href="#">Optic &amp; Accessories</a>
+                <a href="#">Beauty &amp; Skincare</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2026 Éclat &amp; Co. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+    });
+});
+</script>
+</body>
+</html>

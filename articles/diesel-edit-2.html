@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Denim that fits: read the fit, the rise and the size | Éclat Magazine</title>
+    <meta name="description" content="Fit names, rises and stretch decide whether jeans get worn. How to measure a pair you own, read AU and EU sizes, and handle hemming and exchanges.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600;1,700&family=Jost:wght@300;400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --ivory: #FCFAF5;
+            --white: #FFFFFF;
+            --ink: #0C0C0E;
+            --cobalt: #1D3FE0;
+            --muted: #6E6E72;
+            --line: #D9D3C8;
+            --transition: all 0.35s ease;
+        }
+        ::selection { background: var(--ink); color: var(--ivory); }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--ivory);
+            color: var(--ink);
+            line-height: 1.8;
+        }
+        h1,h2,h3,h4 { font-family: 'Playfair Display', serif; font-weight: 700; }
+        .container { max-width: 1260px; margin: 0 auto; padding: 0 24px; }
+        header {
+            position: sticky; top: 0; z-index: 999;
+            background: rgba(252,250,245,0.9);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--line);
+        }
+        .nav-wrap { display: flex; justify-content: space-between; align-items: center; height: 76px; }
+        .logo {
+            font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 800;
+            color: var(--ink); text-decoration: none; letter-spacing: -0.5px;
+        }
+        .logo span { color: var(--cobalt); font-style: italic; }
+        .nav-links a {
+            color: var(--muted); text-decoration: none; margin-left: 30px;
+            font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px;
+            text-transform: uppercase; transition: var(--transition);
+        }
+        .nav-links a:hover { color: var(--cobalt); }
+        .article-wrap { max-width: 780px; margin: 70px auto; }
+        .post-meta {
+            font-family: 'Jost', sans-serif; font-size: 12px; letter-spacing: 2px;
+            text-transform: uppercase; color: var(--cobalt); margin-bottom: 24px;
+            border-bottom: 1px solid var(--line); padding-bottom: 20px;
+        }
+        .article-wrap h1 { font-size: 46px; line-height: 1.15; margin-bottom: 34px; font-weight: 800; }
+        .article-wrap h1 em { font-style: italic; color: var(--cobalt); font-weight: 600; }
+        .article-body p { font-size: 17px; color: #3A3A3E; font-weight: 300; margin-bottom: 24px; }
+        .article-body h2 { font-size: 28px; margin: 52px 0 22px; font-weight: 700; }
+        .article-body h2 em { font-style: italic; color: var(--cobalt); }
+        .pros-cons {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin: 48px 0;
+            border: 1px solid var(--line);
+        }
+        .pros, .cons { padding: 32px; }
+        .pros { border-right: 1px solid var(--line); }
+        .pros h3 { font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #2E7D32; margin-bottom: 16px; }
+        .cons h3 { font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #B3261E; margin-bottom: 16px; }
+        .pros p, .cons p { color: var(--muted); font-size: 15px; margin-bottom: 8px; font-weight: 300; }
+        .buy-block {
+            text-align: center; padding: 56px 44px;
+            background: var(--ink); color: var(--ivory); margin: 56px 0;
+        }
+        .buy-block h3 { font-size: 30px; color: var(--ivory); margin-bottom: 14px; }
+        .buy-block h3 em { font-style: italic; color: var(--white); }
+        .buy-block p { color: rgba(252,250,245,0.65); margin-bottom: 12px; font-weight: 300; }
+        .btn-ink {
+            display: inline-block; margin-top: 18px; padding: 15px 42px;
+            background: var(--cobalt); color: #fff; text-decoration: none;
+            font-family: 'Jost', sans-serif; font-weight: 500; letter-spacing: 2px;
+            text-transform: uppercase; font-size: 13px; transition: var(--transition);
+        }
+        .btn-ink:hover { background: var(--white); color: var(--ink); }
+        .related-posts { margin-top: 70px; }
+        .related-posts h2 { font-size: 28px; margin-bottom: 26px; }
+        .related-posts a {
+            color: var(--ink); text-decoration: none; display: block; margin-bottom: 10px;
+            font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase;
+            transition: var(--transition);
+        }
+        .related-posts a:hover { color: var(--cobalt); }
+        footer {
+            background: var(--ivory); border-top: 1px solid var(--line);
+            padding: 56px 0 30px; margin-top: 80px;
+        }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 44px; }
+        .footer-col h4 { font-size: 13px; font-family: 'Jost', sans-serif; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 18px; }
+        .footer-col p { color: var(--muted); font-size: 14px; font-weight: 300; }
+        .footer-col a { display: block; color: var(--muted); text-decoration: none; margin-bottom: 10px; font-size: 14px; transition: var(--transition); }
+        .footer-col a:hover { color: var(--cobalt); }
+        .copyright {
+            text-align: center; font-family: 'Jost', sans-serif; font-size: 12px;
+            letter-spacing: 2px; text-transform: uppercase; color: var(--muted);
+            padding-top: 22px; border-top: 1px solid var(--line);
+        }
+        @media(max-width:768px){ .pros-cons{grid-template-columns:1fr;} .pros{border-right:none;border-bottom:1px solid var(--line);} .footer-grid{grid-template-columns:1fr 1fr;} .article-wrap h1{font-size:34px;} }
+        @media(max-width:600px){ .footer-grid{grid-template-columns:1fr;} .nav-links{display:none;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Éclat<span>&amp;</span>Co</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">The Edit</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published — Oct 26, 2026 · Lifestyle</div>
+    <h1>Denim that fits: read the fit, the rise and the size</h1>
+
+    <div class="article-body">
+        <p>Every pair of jeans comes with two pieces of information that answer different questions: a fit name and a size. The size says how wide the waistband is, the fit says where the jeans sit, how they fall and what they are meant to look like on a body. Buying online with only one of those two is how wardrobes fill up with jeans that fit at the waist and are wrong everywhere else. The useful skill is reading the fit description as a <strong>set of measurements</strong> rather than as a mood.</p>
+        <h2>Fit is a family, not a measurement</h2>
+        <p>Labels group jeans into families: slim, straight, tapered, relaxed, bootcut, wide. The family describes the line from the knee to the hem, and it is the part that changes an outfit. A straight leg with the same waist as a tapered one behaves completely differently over a boot, and a wide leg needs the right length to sit on a shoe instead of folding over it. Decide the line first, because that is the decision you will still care about in a year.</p>
+        <h2>Rise: where the waistband actually sits</h2>
+        <p><strong>Rise</strong> is the distance from the crotch seam to the top of the waistband, and it decides whether jeans sit at the hip, on the waist or above it. Two pairs in the same size with different rises fit different bodies and different tops. A low rise needs a longer top; a high rise changes the proportion of the legs and works with a tucked shirt. If you know the rise of a pair you already wear, you have the single number that most often explains why a new pair feels wrong.</p>
+        <table>
+            <thead><tr><th>Fit family</th><th>Rise</th><th>Line to the hem</th><th>Waist position</th><th>Watch out for</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Slim</td><td>Usually mid to high</td><td>Close from thigh to ankle</td><td>On or just below the waist</td><td>Tight through the calf after a wash</td></tr>
+            <tr>
+            <td>Straight</td><td>Mid to high</td><td>Even width from knee down</td><td>On the waist</td><td>Hem too long, breaking over the shoe</td></tr>
+            <tr>
+            <td>Tapered</td><td>Mid to high</td><td>Roomy thigh, narrow ankle</td><td>On the waist</td><td>Sock gap at the ankle in winter</td></tr>
+            <tr>
+            <td>Relaxed</td><td>Mid to low</td><td>Loose throughout</td><td>Hip to mid</td><td>Waist gap when sized up for the thigh</td></tr>
+            <tr>
+            <td>Wide leg</td><td>High</td><td>Wide from the hip down</td><td>On or above the waist</td><td>Length decides everything here</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://link.collabglow.com/t/56e4LhPOI8pqSS58cAmrOnBxBLg4Q257ZkOKdhPxkptpS42fRr5xc4LbGd2x3t5vxCN6cK_bn1_ase4s_bfggLww930zFkXFrbyvy44Fy4_c?url=https%3A%2F%2Fwww.diesel.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Diesel</a>.</p>
+        <h2>Stretch, weight and how the denim ages</h2>
+        <p>Fabric decides how the jeans behave after a month. A high proportion of elastane gives a soft feel and a faster loss of shape; rigid denim feels unforgiving for the first week and then holds the shape of the body that wore it. Heavier fabric stands away from the leg and reads as structure, lighter fabric drapes. If the description mentions stretch, buy your usual size and expect a little give; if it mentions rigid or raw, size for the fit you want at the waist rather than for comfort on day one.</p>
+        <h2>Measure a pair you already own</h2>
+        <p>Measuring is faster than guessing. Lay your best-fitting pair flat, button them, and measure across the waistband from edge to edge; double it. Then measure the front rise from the crotch seam to the top edge, the hip across the widest point below the fly, and the inseam from crotch to hem. Compare those four numbers with the chart rather than with your remembered size, because the same label can sit differently across fits, and a size you wore in one cut is not a promise about another.</p>
+        <ul>
+            <li>Waistband laid flat, doubled: the number that decides whether you need a belt.</li>
+            <li>Front rise, crotch seam to the top edge: the number that decides where the jeans sit.</li>
+            <li>Hip at the widest point below the fly, doubled: the number that decides comfort when sitting.</li>
+            <li>Inseam from crotch to hem, measured on the jeans rather than on the leg.</li>
+            <li>Hem opening, because a narrow leg has to clear the shoe or boot you wear most.</li>
+            <li>Fabric composition, since two percent elastane changes how the same size behaves.</li>
+        </ul>
+        <h2>AU, EU and US sizes on the same page</h2>
+        <p>A product page can show a waist in inches, an AU size and a European size at once, and the three are not always generated from the same source. Trust the body measurement over the regional number, and check whether the size shown is the jean's waist measurement or the labelled size, which can differ. Where the page offers a conversion chart, use it to find your measurement rather than to translate your usual label.</p>
+        <h2>Hemming, exchanges and delivery windows</h2>
+        <p>Wash them the way the label says before you decide anything permanent: cold, inside out, no bleach, and out of a hot dryer. Denim that shrinks does it on the first wash, and a pair that fits perfectly in the shop can lose two centimetres of length at home. If you are unsure about the length, keep the original hem intact until the first wash has happened, so the exchange is still open when you know what the fabric will do.</p>
+        <p>Length is the part most often changed after delivery, and it is also the part that ends the return option. Before you have jeans hemmed, wear them and decide the break you want, because a hemmed pair is usually treated as altered and no longer returnable. Check the return window, whether the tags must stay on, and whether exchanges for another size are handled as a new order. For delivery across Australia, note where the parcel ships from, because a regional warehouse and an overseas one give very different arrival windows.</p>
+        <blockquote><p>A pair of jeans is bought twice: once on the page, and once in the mirror after the first wash.</p></blockquote>
+        <h2>The order that gets it right the first time</h2>
+        <p>Start with the line, then the rise, then the fabric, and only then the waist number. Take the four measurements from a pair you already wear and compare them with the chart before you look at the photos. If the page does not state fabric composition or rise, treat the fit name as a mood rather than a specification and ask before ordering. And check the hemming and exchange terms before the first wear, because those conditions are set once and do not come back.</p>
+        <div class="buy-block">
+            <p><a class="btn-ink" href="https://link.collabglow.com/t/56e4LhPOI8pqSS58cAmrOnBxBLg4Q257ZkOKdhPxkptpS42fRr5xc4LbGd2x3t5vxCN6cK_bn1_ase4s_bfggLww930zFkXFrbyvy44Fy4_c?url=https%3A%2F%2Fwww.diesel.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Diesel denim</a></p>
+        </div>
+        <p>Prices, sizes and stock are the ones on the product page when you order; washes and fits change through the season, and a sold-out size may not return in the same fabric.</p>
+        <p style="font-size:13px;color:#888;">Diesel 的內容與價格以官網即時顯示為準（<a href="https://link.collabglow.com/t/56e4LhPOI8pqSS58cAmrOnBxBLg4Q257ZkOKdhPxkptpS42fRr5xc4LbGd2x3t5vxCN6cK_bn1_ase4s_bfggLww930zFkXFrbyvy44Fy4_c?url=https%3A%2F%2Fwww.diesel.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Éclat &amp; Co</h4>
+                <p>A fashion and beauty review journal for North America and Europe. Style observed, quality verified — every purchase, a considered one.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Footwear &amp; Bags</a>
+                <a href="#">Knitwear &amp; Layers</a>
+                <a href="#">Optic &amp; Accessories</a>
+                <a href="#">Beauty &amp; Skincare</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2026 Éclat &amp; Co. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+    });
+});
+</script>
+</body>
+</html>

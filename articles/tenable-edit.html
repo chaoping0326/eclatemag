@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tenable: buying exposure management without buying overlap | Éclat Magazine</title>
+    <meta name="description" content="Tenable One, Hexa AI, exposure, cloud, OT, identity and patch modules. A buying order that tests what you already own before you add a licence.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600;1,700&family=Jost:wght@300;400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --ivory: #FCFAF5;
+            --white: #FFFFFF;
+            --ink: #0C0C0E;
+            --cobalt: #1D3FE0;
+            --muted: #6E6E72;
+            --line: #D9D3C8;
+            --transition: all 0.35s ease;
+        }
+        ::selection { background: var(--ink); color: var(--ivory); }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--ivory);
+            color: var(--ink);
+            line-height: 1.8;
+        }
+        h1,h2,h3,h4 { font-family: 'Playfair Display', serif; font-weight: 700; }
+        .container { max-width: 1260px; margin: 0 auto; padding: 0 24px; }
+        header {
+            position: sticky; top: 0; z-index: 999;
+            background: rgba(252,250,245,0.9);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--line);
+        }
+        .nav-wrap { display: flex; justify-content: space-between; align-items: center; height: 76px; }
+        .logo {
+            font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 800;
+            color: var(--ink); text-decoration: none; letter-spacing: -0.5px;
+        }
+        .logo span { color: var(--cobalt); font-style: italic; }
+        .nav-links a {
+            color: var(--muted); text-decoration: none; margin-left: 30px;
+            font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px;
+            text-transform: uppercase; transition: var(--transition);
+        }
+        .nav-links a:hover { color: var(--cobalt); }
+        .article-wrap { max-width: 780px; margin: 70px auto; }
+        .post-meta {
+            font-family: 'Jost', sans-serif; font-size: 12px; letter-spacing: 2px;
+            text-transform: uppercase; color: var(--cobalt); margin-bottom: 24px;
+            border-bottom: 1px solid var(--line); padding-bottom: 20px;
+        }
+        .article-wrap h1 { font-size: 46px; line-height: 1.15; margin-bottom: 34px; font-weight: 800; }
+        .article-wrap h1 em { font-style: italic; color: var(--cobalt); font-weight: 600; }
+        .article-body p { font-size: 17px; color: #3A3A3E; font-weight: 300; margin-bottom: 24px; }
+        .article-body h2 { font-size: 28px; margin: 52px 0 22px; font-weight: 700; }
+        .article-body h2 em { font-style: italic; color: var(--cobalt); }
+        .pros-cons {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin: 48px 0;
+            border: 1px solid var(--line);
+        }
+        .pros, .cons { padding: 32px; }
+        .pros { border-right: 1px solid var(--line); }
+        .pros h3 { font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #2E7D32; margin-bottom: 16px; }
+        .cons h3 { font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #B3261E; margin-bottom: 16px; }
+        .pros p, .cons p { color: var(--muted); font-size: 15px; margin-bottom: 8px; font-weight: 300; }
+        .buy-block {
+            text-align: center; padding: 56px 44px;
+            background: var(--ink); color: var(--ivory); margin: 56px 0;
+        }
+        .buy-block h3 { font-size: 30px; color: var(--ivory); margin-bottom: 14px; }
+        .buy-block h3 em { font-style: italic; color: var(--white); }
+        .buy-block p { color: rgba(252,250,245,0.65); margin-bottom: 12px; font-weight: 300; }
+        .btn-ink {
+            display: inline-block; margin-top: 18px; padding: 15px 42px;
+            background: var(--cobalt); color: #fff; text-decoration: none;
+            font-family: 'Jost', sans-serif; font-weight: 500; letter-spacing: 2px;
+            text-transform: uppercase; font-size: 13px; transition: var(--transition);
+        }
+        .btn-ink:hover { background: var(--white); color: var(--ink); }
+        .related-posts { margin-top: 70px; }
+        .related-posts h2 { font-size: 28px; margin-bottom: 26px; }
+        .related-posts a {
+            color: var(--ink); text-decoration: none; display: block; margin-bottom: 10px;
+            font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase;
+            transition: var(--transition);
+        }
+        .related-posts a:hover { color: var(--cobalt); }
+        footer {
+            background: var(--ivory); border-top: 1px solid var(--line);
+            padding: 56px 0 30px; margin-top: 80px;
+        }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 44px; }
+        .footer-col h4 { font-size: 13px; font-family: 'Jost', sans-serif; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 18px; }
+        .footer-col p { color: var(--muted); font-size: 14px; font-weight: 300; }
+        .footer-col a { display: block; color: var(--muted); text-decoration: none; margin-bottom: 10px; font-size: 14px; transition: var(--transition); }
+        .footer-col a:hover { color: var(--cobalt); }
+        .copyright {
+            text-align: center; font-family: 'Jost', sans-serif; font-size: 12px;
+            letter-spacing: 2px; text-transform: uppercase; color: var(--muted);
+            padding-top: 22px; border-top: 1px solid var(--line);
+        }
+        @media(max-width:768px){ .pros-cons{grid-template-columns:1fr;} .pros{border-right:none;border-bottom:1px solid var(--line);} .footer-grid{grid-template-columns:1fr 1fr;} .article-wrap h1{font-size:34px;} }
+        @media(max-width:600px){ .footer-grid{grid-template-columns:1fr;} .nav-links{display:none;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Éclat<span>&amp;</span>Co</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">The Edit</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published — Aug 31, 2026 · Lifestyle</div>
+    <h1>Tenable: buying exposure management without buying overlap</h1>
+
+    <div class="article-body">
+        <p>Tenable's homepage opens with a claim rather than a product: AI risk spreads like wildfire, and the platform keeps you in control. Under that line sit a dozen named capabilities — exposure management, AI security, cloud security, OT security, vulnerability management, identity security, patch management, attack surface management, web application scanning, tool connectors, <strong>Hexa AI</strong> and <strong>Tenable One</strong>. The buying problem is not a shortage of options. It is that eight of those names describe things a security team often already pays for somewhere else, and the licence you need depends entirely on which of them you can honestly tick off.</p>
+        <h2>Start with the asset list, not the module list</h2>
+        <p>Every module on this page answers a question about a population of things: servers, workloads, cloud accounts, industrial controllers, identities, web applications. Before you read a single product page, write down what you actually have and who already reports on it. A team with a strong cloud posture tool and no operational technology estate does not need the OT module first. A team with neither needs visibility before it needs agentic automation. The page is organised by capability because that is how software is sold; your estate is organised by ownership, and the two maps rarely line up.</p>
+        <table>
+            <thead><tr><th>Capability named on the page</th><th>The question it answers</th><th>Common overlap</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Vulnerability Management</td><td>Which known flaws are on which hosts</td><td>Endpoint or patch tools already installed</td></tr>
+            <tr>
+            <td>Exposure Management</td><td>Which of those flaws actually matter now</td><td>Risk scoring in an existing SIEM</td></tr>
+            <tr>
+            <td>Attack Surface Management</td><td>What is exposed that we do not know about</td><td>External scanning vendor</td></tr>
+            <tr>
+            <td>Cloud Security</td><td>Which cloud identities and workloads are misconfigured</td><td>Cloud provider native tooling</td></tr>
+            <tr>
+            <td>OT Security</td><td>What is running on the industrial network</td><td>Network monitoring</td></tr>
+            <tr>
+            <td>Identity Security</td><td>Which accounts carry disproportionate risk</td><td>Identity provider reporting</td></tr>
+            <tr>
+            <td>Web App Scanning</td><td>Are our public applications vulnerable</td><td>Application security testing</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://link.collabglow.com/t/14f0qGQRJ66fpOqqL_a8ZjIMRxEY9ZXd0mczTVItPhcf_aW9a8FSJMhlLfFtZw8zESGKURDMVJM4jjflHRgsYC_b8CXgKvnvVgUlYY0p_bw_c?url=https%3A%2F%2Fwww.tenable.com" target="_blank" rel="sponsored nofollow noopener">Shop Tenable</a>.</p>
+        <h2>Tenable One is a consolidation argument, so price it as one</h2>
+        <p>The pitch bundled under <strong>Tenable One</strong> is unification: <strong>Unify visibility</strong> first, then <strong>Unify insight</strong>. That is a claim about reducing the number of consoles and the number of severity scales you reconcile, not a claim about finding more bugs. Which means the honest business case is a subtraction: count the tools you would retire, the analysts' hours spent cross-referencing them, and the duplicate agents on each host. If that subtraction is small, a unified platform is a nicer interface rather than a saving, and the module-by-module route will usually cost less.</p>
+        <h2>Hexa AI and the agentic fleet: what to test, not what to believe</h2>
+        <p>The page describes <strong>Hexa AI</strong> and what it calls the industry's first always-on, agentic fleet for exposure management, plus a <strong>CyberAgents Exchange</strong>. This is the part of the pitch that is hardest to evaluate from a web page, because autonomy is a claim about behaviour over time, not a feature you can see in a demo. Ask three questions in a trial: what the agents are allowed to change without approval, how a wrong decision is rolled back, and what the audit trail looks like a month later. If those three answers are concrete, the feature is real for your environment.</p>
+        <h2>The AI security module is a scope question</h2>
+        <p>AI security sits on the page next to cloud and vulnerability management, and it is easy to buy it as a badge rather than as coverage. Decide what you are protecting: models you build, models you consume through an API, or the data that flows into either. Each of those needs different controls, and only some of them live in an exposure management platform. If your organisation has not yet written down which AI systems are in scope, that document is the prerequisite for this module, not the module itself.</p>
+        <h2>Connectors decide whether the platform is a hub or another silo</h2>
+        <p>The <strong>Security Tool Connectors</strong> item is the least glamorous and the most decisive. A platform that ingests from your endpoint tool, your cloud accounts and your ticketing system replaces a spreadsheet of findings. A platform that ingests from none of them becomes a fourth place to look. Before the commercial conversation, list the five sources you would connect in the first month and check that each has a documented integration. If three of the five do not, the deployment will stall after the pilot regardless of how good the detection is.</p>
+        <h2>Analyst recognition is context, not evidence</h2>
+        <p>An <strong>Analyst recognition</strong> block appears on the page, and it is worth reading the way you would read a review of a car you have not driven. It tells you the vendor is large enough to be evaluated and that the category exists. It does not tell you whether the scanner will cope with your legacy subnet or whether your team will use the console. Use it to shortlist, never to decide. The same applies to the announcement blocks: announcements describe direction, while your renewal date describes your deadline.</p>
+        <h2>A sequence that survives procurement</h2>
+        <ul>
+            <li>Inventory the tools that already answer each question on the table above.</li>
+            <li>Buy visibility before automation: attack surface and vulnerability first.</li>
+            <li>Trial the agentic features on a small, reversible scope and read the audit trail.</li>
+            <li>Write the AI scope document before you scope the AI security module.</li>
+            <li>Check the five integrations you need in month one, not the hundred in the brochure.</li>
+            <li>Price Tenable One against the tools you would actually retire.</li>
+        </ul>
+        <blockquote><p>A unified platform is worth the money only if you can name the consoles and the duplicate agents it lets you delete.</p></blockquote>
+        <h2>How the commercial conversation usually goes</h2>
+        <p>The page's own route is a <strong>Get started</strong> button and a form that ends with a sales development representative getting in touch, so expect a scoping call rather than a checkout. Go into it with the asset counts and the module list you have already decided on, because a quote built from a vague estate is always larger than one built from a specific scope. Pricing here is quoted rather than published, so the number you are given reflects seats, assets and modules; ask for it broken down by module so you can drop one without renegotiating everything.</p>
+        <div class="buy-block">
+            <p><a class="btn-ink" href="https://link.collabglow.com/t/14f0qGQRJ66fpOqqL_a8ZjIMRxEY9ZXd0mczTVItPhcf_aW9a8FSJMhlLfFtZw8zESGKURDMVJM4jjflHRgsYC_b8CXgKvnvVgUlYY0p_bw_c?url=https%3A%2F%2Fwww.tenable.com" target="_blank" rel="sponsored nofollow noopener">Explore Tenable</a></p>
+        </div>
+        <p>In short: map each named capability to a question your team already asks, buy the visibility layer first, test the agentic layer on a small reversible scope, and treat Tenable One as a subtraction exercise against the tools you would retire. Capabilities and bundles on the page change, and pricing is quoted per conversation, so the scoped proposal is the only number worth comparing.</p>
+        <p style="font-size:13px;color:#888;">Tenable 的內容與價格以官網即時顯示為準（<a href="https://link.collabglow.com/t/14f0qGQRJ66fpOqqL_a8ZjIMRxEY9ZXd0mczTVItPhcf_aW9a8FSJMhlLfFtZw8zESGKURDMVJM4jjflHRgsYC_b8CXgKvnvVgUlYY0p_bw_c?url=https%3A%2F%2Fwww.tenable.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Éclat &amp; Co</h4>
+                <p>A fashion and beauty review journal for North America and Europe. Style observed, quality verified — every purchase, a considered one.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Footwear &amp; Bags</a>
+                <a href="#">Knitwear &amp; Layers</a>
+                <a href="#">Optic &amp; Accessories</a>
+                <a href="#">Beauty &amp; Skincare</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2026 Éclat &amp; Co. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+    });
+});
+</script>
+</body>
+</html>

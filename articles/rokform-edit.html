@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rokform: choose the mount first, then the case | Éclat Magazine</title>
+    <meta name="description" content="The case is the mounting system, not a cover: how to sequence case, ring and mount at Rokform, and why the $50 free-shipping line changes the basket.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600;1,700&family=Jost:wght@300;400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --ivory: #FCFAF5;
+            --white: #FFFFFF;
+            --ink: #0C0C0E;
+            --cobalt: #1D3FE0;
+            --muted: #6E6E72;
+            --line: #D9D3C8;
+            --transition: all 0.35s ease;
+        }
+        ::selection { background: var(--ink); color: var(--ivory); }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--ivory);
+            color: var(--ink);
+            line-height: 1.8;
+        }
+        h1,h2,h3,h4 { font-family: 'Playfair Display', serif; font-weight: 700; }
+        .container { max-width: 1260px; margin: 0 auto; padding: 0 24px; }
+        header {
+            position: sticky; top: 0; z-index: 999;
+            background: rgba(252,250,245,0.9);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--line);
+        }
+        .nav-wrap { display: flex; justify-content: space-between; align-items: center; height: 76px; }
+        .logo {
+            font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 800;
+            color: var(--ink); text-decoration: none; letter-spacing: -0.5px;
+        }
+        .logo span { color: var(--cobalt); font-style: italic; }
+        .nav-links a {
+            color: var(--muted); text-decoration: none; margin-left: 30px;
+            font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px;
+            text-transform: uppercase; transition: var(--transition);
+        }
+        .nav-links a:hover { color: var(--cobalt); }
+        .article-wrap { max-width: 780px; margin: 70px auto; }
+        .post-meta {
+            font-family: 'Jost', sans-serif; font-size: 12px; letter-spacing: 2px;
+            text-transform: uppercase; color: var(--cobalt); margin-bottom: 24px;
+            border-bottom: 1px solid var(--line); padding-bottom: 20px;
+        }
+        .article-wrap h1 { font-size: 46px; line-height: 1.15; margin-bottom: 34px; font-weight: 800; }
+        .article-wrap h1 em { font-style: italic; color: var(--cobalt); font-weight: 600; }
+        .article-body p { font-size: 17px; color: #3A3A3E; font-weight: 300; margin-bottom: 24px; }
+        .article-body h2 { font-size: 28px; margin: 52px 0 22px; font-weight: 700; }
+        .article-body h2 em { font-style: italic; color: var(--cobalt); }
+        .pros-cons {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin: 48px 0;
+            border: 1px solid var(--line);
+        }
+        .pros, .cons { padding: 32px; }
+        .pros { border-right: 1px solid var(--line); }
+        .pros h3 { font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #2E7D32; margin-bottom: 16px; }
+        .cons h3 { font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #B3261E; margin-bottom: 16px; }
+        .pros p, .cons p { color: var(--muted); font-size: 15px; margin-bottom: 8px; font-weight: 300; }
+        .buy-block {
+            text-align: center; padding: 56px 44px;
+            background: var(--ink); color: var(--ivory); margin: 56px 0;
+        }
+        .buy-block h3 { font-size: 30px; color: var(--ivory); margin-bottom: 14px; }
+        .buy-block h3 em { font-style: italic; color: var(--white); }
+        .buy-block p { color: rgba(252,250,245,0.65); margin-bottom: 12px; font-weight: 300; }
+        .btn-ink {
+            display: inline-block; margin-top: 18px; padding: 15px 42px;
+            background: var(--cobalt); color: #fff; text-decoration: none;
+            font-family: 'Jost', sans-serif; font-weight: 500; letter-spacing: 2px;
+            text-transform: uppercase; font-size: 13px; transition: var(--transition);
+        }
+        .btn-ink:hover { background: var(--white); color: var(--ink); }
+        .related-posts { margin-top: 70px; }
+        .related-posts h2 { font-size: 28px; margin-bottom: 26px; }
+        .related-posts a {
+            color: var(--ink); text-decoration: none; display: block; margin-bottom: 10px;
+            font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase;
+            transition: var(--transition);
+        }
+        .related-posts a:hover { color: var(--cobalt); }
+        footer {
+            background: var(--ivory); border-top: 1px solid var(--line);
+            padding: 56px 0 30px; margin-top: 80px;
+        }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 44px; }
+        .footer-col h4 { font-size: 13px; font-family: 'Jost', sans-serif; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 18px; }
+        .footer-col p { color: var(--muted); font-size: 14px; font-weight: 300; }
+        .footer-col a { display: block; color: var(--muted); text-decoration: none; margin-bottom: 10px; font-size: 14px; transition: var(--transition); }
+        .footer-col a:hover { color: var(--cobalt); }
+        .copyright {
+            text-align: center; font-family: 'Jost', sans-serif; font-size: 12px;
+            letter-spacing: 2px; text-transform: uppercase; color: var(--muted);
+            padding-top: 22px; border-top: 1px solid var(--line);
+        }
+        @media(max-width:768px){ .pros-cons{grid-template-columns:1fr;} .pros{border-right:none;border-bottom:1px solid var(--line);} .footer-grid{grid-template-columns:1fr 1fr;} .article-wrap h1{font-size:34px;} }
+        @media(max-width:600px){ .footer-grid{grid-template-columns:1fr;} .nav-links{display:none;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Éclat<span>&amp;</span>Co</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">The Edit</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published — Sep 12, 2026 · Lifestyle</div>
+    <h1>Rokform: choose the mount first, then the case</h1>
+
+    <div class="article-body">
+        <p>Most phone case shopping is a single question about protection and a second about colour. Rokform makes that insufficient, because its cases are also the attachment point for a family of mounts — bike, motorcycle, golf, car — and the case you choose constrains which of those you can use later. Buying the case first and discovering the mount second is the standard way to end up with an accessory that fits a phone you no longer carry.</p>
+        <h2>The case is part of the mounting system</h2>
+        <p>The range splits along one line rather than several: <strong>Rugged</strong> and <strong>Crystal</strong>. Both exist for the same list of devices — the iPhone 17 Pro Max, iPhone 17 Pro, iPhone 17 Air, the iPhone 16 Pro Max, and the Galaxy S25 Ultra — and both are priced at <strong>$69.99</strong>. That identical price is the useful fact. It means the choice is not a budget decision at all: it is a decision about whether you want to see the phone or armour it.</p>
+        <p>Once that is settled, the mounts become the real question. The page groups them separately — Cases, Accessories, Motorcycle, Bike, Golf — and the accessories are where the system lives: a magnetic sport ring with a stand, a RokLock sport ring, a magnetic wireless charging stand, a wallet with a stand, a car screen mount charger, and a motorcycle bar mount.</p>
+        <h2>Pick the mount before you pick the case</h2>
+        <table>
+            <thead><tr><th>Buy this</th><th>Price shown</th><th>What decides it</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Rugged or Crystal case</td><td>$69.99</td><td>Whether the phone should be visible or covered, and which model you carry</td></tr>
+            <tr>
+            <td>Magnetic sport ring with stand</td><td>$39.99</td><td>You want a grip and a kickstand without a full mount</td></tr>
+            <tr>
+            <td>RokLock sport ring</td><td>$39.99</td><td>You intend to add a RokLock mount later and want the interface now</td></tr>
+            <tr>
+            <td>Magnetic wireless charging stand</td><td>$49.99</td><td>Desk or bedside charging, with the phone held upright</td></tr>
+            <tr>
+            <td>Wallet with stand</td><td>$99.99</td><td>Cards and a stand in one piece, on a phone you already mount</td></tr>
+            <tr>
+            <td>Car screen mount charger</td><td>$99.99</td><td>Navigation in the car, with charging at the same point</td></tr>
+            <tr>
+            <td>Motorcycle bar mount</td><td>$169.99</td><td>The bike is the reason you are buying any of this</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://link.collabglow.com/t/0f87yYYlZ9sJ2NqzdpTTMzX8sUr1rxjYA6XaBeUnWfxluINp1l5JBqzlwUDFhBn4TeBk1paF1B9QjaN3EZzT_amJt8s8JthC6aaRKuEY_c?url=https%3A%2F%2Fwww.rokform.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Rokform</a>.</p>
+        <h2>The $50 line reorganises the basket</h2>
+        <p>Shipping is free on orders over <strong>$50</strong>. Read against the price list, that single line does more to shape a sensible order than any promotion. A case at $69.99 clears the threshold on its own. A sport ring at $39.99 does not. So a ring bought alone pays for shipping, while a ring added to a case order does not — which means the rational move is to attach the small accessory to the case purchase rather than buy it later.</p>
+        <p>The same arithmetic argues against buying the ring and the mount in two separate orders. If you know you want both, they belong in one basket, because the second order is the one that carries a shipping charge for no reason.</p>
+        <h2>What to buy together</h2>
+        <ul>
+            <li>The case and the ring in one order, since the ring alone falls under the free-shipping line.</li>
+            <li>The mount you will actually use, not the most capable one — a motorcycle bar mount on a phone that never sees a bike is the most expensive kind of optimism.</li>
+            <li>One charging solution, decided by where the phone sits at night rather than by what is on offer.</li>
+            <li>A wallet only if you already carry cards in a case; adding one to a phone that also has a stand makes a thick stack.</li>
+            <li>A screen protector if you keep the phone in a bag, because a Rugged case protects the edges rather than the glass.</li>
+            <li>The next generation's case only when the phone changes, not in advance.</li>
+        </ul>
+        <h2>Fitment across generations</h2>
+        <p>The case list is explicit about device, and that is worth reading carefully rather than skimming. It covers the iPhone 17 family and, alongside it, the iPhone 16 Pro Max — an older device still served. It also runs dedicated iPhone 18 sections for the Pro and Pro Max and for Rugged cases. The practical consequence: if you upgrade annually, a case bought for the current phone will not carry over, so the mount is the part of the system that survives an upgrade and the case is the part that does not.</p>
+        <p>That is the argument for spending on the mount and being conservative on the case. You will replace the case; you will keep the mount. A $169.99 motorcycle bar mount is expensive once, while a case is a recurring cost every time the phone changes.</p>
+        <h2>Power, in one place</h2>
+        <p>The page groups charging under a Power Simplified heading, with the magnetic wireless stand at <strong>$49.99</strong> and the car screen mount charger at <strong>$99.99</strong>. The reason to be deliberate here is that charging is the one accessory bought twice if it is bought carelessly: once for the desk and once for the car, usually in the wrong order. Decide the two places the phone actually rests — a desk and a car, a bedside and a bike — and buy for those places only.</p>
+        <blockquote><p>Spend on the mount and be boring about the case. The mount survives the upgrade, the case never does.</p></blockquote>
+        <h2>What to skip</h2>
+        <p>Skip the second ring. The sport ring and the RokLock ring are two interfaces, and buying both before you own a mount is buying a decision you have not made. Skip a wallet and a stand as separate purchases on a phone that will hold both, because the stack gets thick in a pocket. Skip the largest mount unless the activity is already a habit rather than an intention. And skip buying a case for a phone you have not received yet.</p>
+        <h2>Order of decision</h2>
+        <p>Name the place the phone will be mounted. Choose the mount for that place. Choose Rugged or Crystal by whether you want to see the phone. Attach the ring to the same order so the basket clears the shipping line. Then stop, and add charging only for the second location. Prices and fitment lists change with each device generation, so confirm the model on the item page before checkout.</p>
+        <div class="buy-block">
+            <p><a class="btn-ink" href="https://link.collabglow.com/t/0f87yYYlZ9sJ2NqzdpTTMzX8sUr1rxjYA6XaBeUnWfxluINp1l5JBqzlwUDFhBn4TeBk1paF1B9QjaN3EZzT_amJt8s8JthC6aaRKuEY_c?url=https%3A%2F%2Fwww.rokform.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Rokform</a></p>
+        </div>
+        <p>Model names, category groupings, prices and the free-shipping threshold described here come from Rokform's own pages. The sequencing and the fitment reasoning are editorial.</p>
+        <p style="font-size:13px;color:#888;">Rokform 的內容與價格以官網即時顯示為準（<a href="https://link.collabglow.com/t/0f87yYYlZ9sJ2NqzdpTTMzX8sUr1rxjYA6XaBeUnWfxluINp1l5JBqzlwUDFhBn4TeBk1paF1B9QjaN3EZzT_amJt8s8JthC6aaRKuEY_c?url=https%3A%2F%2Fwww.rokform.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Éclat &amp; Co</h4>
+                <p>A fashion and beauty review journal for North America and Europe. Style observed, quality verified — every purchase, a considered one.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Footwear &amp; Bags</a>
+                <a href="#">Knitwear &amp; Layers</a>
+                <a href="#">Optic &amp; Accessories</a>
+                <a href="#">Beauty &amp; Skincare</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2026 Éclat &amp; Co. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+    });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuts.com Holiday Buying Guide: Bands, Tins and Tiers | Éclat Magazine</title>
+    <meta name="description" content="How to split a Nuts.com holiday order between the snack table, the gift table and the office, with the priced items that earn their place in each band.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600;1,700&family=Jost:wght@300;400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --ivory: #FCFAF5;
+            --white: #FFFFFF;
+            --ink: #0C0C0E;
+            --cobalt: #1D3FE0;
+            --muted: #6E6E72;
+            --line: #D9D3C8;
+            --transition: all 0.35s ease;
+        }
+        ::selection { background: var(--ink); color: var(--ivory); }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--ivory);
+            color: var(--ink);
+            line-height: 1.8;
+        }
+        h1,h2,h3,h4 { font-family: 'Playfair Display', serif; font-weight: 700; }
+        .container { max-width: 1260px; margin: 0 auto; padding: 0 24px; }
+        header {
+            position: sticky; top: 0; z-index: 999;
+            background: rgba(252,250,245,0.9);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--line);
+        }
+        .nav-wrap { display: flex; justify-content: space-between; align-items: center; height: 76px; }
+        .logo {
+            font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 800;
+            color: var(--ink); text-decoration: none; letter-spacing: -0.5px;
+        }
+        .logo span { color: var(--cobalt); font-style: italic; }
+        .nav-links a {
+            color: var(--muted); text-decoration: none; margin-left: 30px;
+            font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px;
+            text-transform: uppercase; transition: var(--transition);
+        }
+        .nav-links a:hover { color: var(--cobalt); }
+        .article-wrap { max-width: 780px; margin: 70px auto; }
+        .post-meta {
+            font-family: 'Jost', sans-serif; font-size: 12px; letter-spacing: 2px;
+            text-transform: uppercase; color: var(--cobalt); margin-bottom: 24px;
+            border-bottom: 1px solid var(--line); padding-bottom: 20px;
+        }
+        .article-wrap h1 { font-size: 46px; line-height: 1.15; margin-bottom: 34px; font-weight: 800; }
+        .article-wrap h1 em { font-style: italic; color: var(--cobalt); font-weight: 600; }
+        .article-body p { font-size: 17px; color: #3A3A3E; font-weight: 300; margin-bottom: 24px; }
+        .article-body h2 { font-size: 28px; margin: 52px 0 22px; font-weight: 700; }
+        .article-body h2 em { font-style: italic; color: var(--cobalt); }
+        .pros-cons {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin: 48px 0;
+            border: 1px solid var(--line);
+        }
+        .pros, .cons { padding: 32px; }
+        .pros { border-right: 1px solid var(--line); }
+        .pros h3 { font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #2E7D32; margin-bottom: 16px; }
+        .cons h3 { font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #B3261E; margin-bottom: 16px; }
+        .pros p, .cons p { color: var(--muted); font-size: 15px; margin-bottom: 8px; font-weight: 300; }
+        .buy-block {
+            text-align: center; padding: 56px 44px;
+            background: var(--ink); color: var(--ivory); margin: 56px 0;
+        }
+        .buy-block h3 { font-size: 30px; color: var(--ivory); margin-bottom: 14px; }
+        .buy-block h3 em { font-style: italic; color: var(--white); }
+        .buy-block p { color: rgba(252,250,245,0.65); margin-bottom: 12px; font-weight: 300; }
+        .btn-ink {
+            display: inline-block; margin-top: 18px; padding: 15px 42px;
+            background: var(--cobalt); color: #fff; text-decoration: none;
+            font-family: 'Jost', sans-serif; font-weight: 500; letter-spacing: 2px;
+            text-transform: uppercase; font-size: 13px; transition: var(--transition);
+        }
+        .btn-ink:hover { background: var(--white); color: var(--ink); }
+        .related-posts { margin-top: 70px; }
+        .related-posts h2 { font-size: 28px; margin-bottom: 26px; }
+        .related-posts a {
+            color: var(--ink); text-decoration: none; display: block; margin-bottom: 10px;
+            font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase;
+            transition: var(--transition);
+        }
+        .related-posts a:hover { color: var(--cobalt); }
+        footer {
+            background: var(--ivory); border-top: 1px solid var(--line);
+            padding: 56px 0 30px; margin-top: 80px;
+        }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 44px; }
+        .footer-col h4 { font-size: 13px; font-family: 'Jost', sans-serif; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 18px; }
+        .footer-col p { color: var(--muted); font-size: 14px; font-weight: 300; }
+        .footer-col a { display: block; color: var(--muted); text-decoration: none; margin-bottom: 10px; font-size: 14px; transition: var(--transition); }
+        .footer-col a:hover { color: var(--cobalt); }
+        .copyright {
+            text-align: center; font-family: 'Jost', sans-serif; font-size: 12px;
+            letter-spacing: 2px; text-transform: uppercase; color: var(--muted);
+            padding-top: 22px; border-top: 1px solid var(--line);
+        }
+        @media(max-width:768px){ .pros-cons{grid-template-columns:1fr;} .pros{border-right:none;border-bottom:1px solid var(--line);} .footer-grid{grid-template-columns:1fr 1fr;} .article-wrap h1{font-size:34px;} }
+        @media(max-width:600px){ .footer-grid{grid-template-columns:1fr;} .nav-links{display:none;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Éclat<span>&amp;</span>Co</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">The Edit</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published — Oct 30, 2026 · Lifestyle</div>
+    <h1>Nuts.com Holiday Buying Guide: Bands, Tins and Tiers</h1>
+
+    <div class="article-body">
+        <p>Holiday snacking looks like one shopping job and is really two. One half of the order feeds the people already in the house, at a rate of a handful every hour; the other half goes out of the door as a gift and has to look considered on arrival. Nuts.com puts both on the same page under Holiday Treats, and the prices are close enough that the boundary blurs: a $5.99 bag of Christmas Gummy Bears and a $24.99 candy tin sit two rows apart and do completely different work.</p>
+        <h2>Start with the table, not the gifts</h2>
+        <p>The snack table is the cheaper half of the order and the one most often under-planned. Work out how many people will be in the house and for how many days, then buy volume in the cheapest band that still looks festive: the Christmas Spice Drops, Gummy Snowmen & Trees and Christmas Gummy Bears are all $5.99, and three or four packs of those cover a week of grazing for less than one tin. The expensive items are not wasted in that role, but they are being used as a gift when they are functioning as a snack.</p>
+        <table>
+            <thead><tr><th>Item</th><th>Price</th><th>Where it earns its place</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Christmas Spice Drops</td><td>$5.99</td><td>A bowl by the door that refills itself</td></tr>
+            <tr>
+            <td>Gummy Snowmen & Trees</td><td>$5.99</td><td>The children's table, and the office kitchen</td></tr>
+            <tr>
+            <td>Christmas Gummy Bears</td><td>$5.99</td><td>Volume: buy three rather than one</td></tr>
+            <tr>
+            <td>Christmas Jordan Almonds</td><td>$7.99</td><td>Small dishes, place settings, favours</td></tr>
+            <tr>
+            <td>Dark Chocolate Peppermint Twist Pretzels</td><td>$7.99</td><td>The sweet-and-salty bowl that empties first</td></tr>
+            <tr>
+            <td>Christmas Nonpareils</td><td>$8.99</td><td>A classic nobody argues with</td></tr>
+            <tr>
+            <td>Christmas Tree Yogurt Flavored Pretzels</td><td>$8.99</td><td>A festive shape for a mixed platter</td></tr>
+            <tr>
+            <td>Yogurt Snowflake Pretzels</td><td>$8.99</td><td>The same job in white, for a different platter</td></tr>
+            <tr>
+            <td>Holly Jolly Jingle Mix</td><td>$9.99</td><td>One bag that covers a mixed table</td></tr>
+            <tr>
+            <td>Peppermint Bark Bites</td><td>$11.99</td><td>Small-format gifting without a tin</td></tr>
+            <tr>
+            <td>Fresh Chestnuts</td><td>$13.99</td><td>The one item that needs a plan to serve</td></tr>
+            <tr>
+            <td>Peppermint Bark</td><td>$14.99</td><td>A centrepiece rather than a side bowl</td></tr>
+            <tr>
+            <td>Old Fashioned Christmas Candy Tin</td><td>$24.99</td><td>A gift that has to survive a courier</td></tr>
+            <tr>
+            <td>Deluxe Holly Jolly Jingle Snack Mix Tin</td><td>$24.99</td><td>The office or a household, not one person</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://link.collabglow.com/t/9a69gLWouOx2fjoIoEpoL9eRW1fQDbHojxL91GD0jI3n1HUpQw615C_aEJIwUFpRm4AYqHu1PklVkauRUATUFT5DBTPYKfgsoZ1qeCD4G?url=https%3A%2F%2Fnuts.com" target="_blank" rel="sponsored nofollow noopener">Shop Nuts</a>.</p>
+        <p>Read the table as three bands rather than fourteen decisions. Under $10 you are buying volume and variety, and the right move is three or four different items instead of a lot of one. Between $11.99 and $14.99 you are buying format, because the peppermint pieces and the chestnuts are about how the thing is served. At $24.99 you are buying a container that has to travel, and the contents matter less than whether the tin arrives dented.</p>
+        <h2>The $8.99 pretzel problem</h2>
+        <p>Three pretzel items sit within a dollar of each other: the Christmas Tree Yogurt Flavored Pretzels at $8.99, the Yogurt Snowflake Pretzels at $8.99 and the Dark Chocolate Peppermint Twist Pretzels at $7.99. They are not interchangeable on a table. Two of them are yogurt-coated, which means they are sweet and pale and read as decoration; the third is dark chocolate and peppermint, which reads as dessert. Buy one yogurt pretzel and the chocolate one, and you have both jobs covered for under $17. Buy all three and you have two bowls that taste the same.</p>
+        <p>The same logic applies to the two peppermint items. The Peppermint Bark at $14.99 is the platter centrepiece, broken into pieces on a board; the Peppermint Bark Bites at $11.99 are the same flavour in a format you can hand to someone. If the gathering is at your house, buy the bark. If you are sending something to three different people, buy the bites. Paying $3 less for the bites is not a saving when what you needed was something to put on a plate.</p>
+        <h2>Tins: the $24.99 decision</h2>
+        <p>The Old Fashioned Christmas Candy Tin and the Deluxe Holly Jolly Jingle Snack Mix Tin both cost $24.99, and the choice between them is about the recipient rather than the contents. The candy tin is a nostalgia purchase: it is the object someone remembers from a childhood Christmas. The snack mix tin is a practical one: it is a large, shareable volume for a household or an office kitchen where nobody will keep the container afterwards. Sending the candy tin to an office wastes it; sending the snack mix to one person means they will still be eating it in February.</p>
+        <p>The Holly Jolly Jingle Mix at $9.99 is the compromise that usually works better than either. It gives you the festive mix without the tin, which makes it the right item for a neighbour, a teacher or anyone you want to acknowledge without starting a gift escalation. If you are building a list of eight or ten small gifts, that $9.99 bag will do more work than two $24.99 tins.</p>
+        <h2>Auto-delivery, the $59 threshold and business orders</h2>
+        <p>Three published conditions shape the order. Shipping is free over $59, which is roughly six or seven items from the under-$10 band, or two $24.99 tins plus a $9.99 mix, so a single-tin order is the one that pays for delivery. Auto-delivery takes 5% off, and it is worth using for the items you will genuinely re-order in January, not for a seasonal tin you will never buy again. There is also a Nuts For Business route, which matters if the holiday order is really an office order and needs to be one invoice rather than six.</p>
+        <p>The reviews give one useful reference point: the Butter Toffee Mixed Nuts carry a 4.71 rating from 1,391 ratings, which is the kind of volume that makes a score meaningful. Compare that with an item that has a handful of reviews and the difference is obvious. The <em>Happy snackers</em> and <em>As seen on</em> sections are marketing, but the rating count next to a product is not, and it is the fastest way to tell which items people actually re-order.</p>
+        <h2>Five things to leave on the shelf</h2>
+        <ul>
+            <li>Two yogurt-coated pretzels in the same order: they occupy the same bowl and taste the same.</li>
+            <li>A $24.99 tin as a gift for one person, when the $9.99 mix would be finished and enjoyed.</li>
+            <li>Fresh chestnuts without an oven plan and a serving dish ready for them.</li>
+            <li>Auto-delivery on a seasonal item you will not want in February.</li>
+            <li>A single-tin order that pays for delivery when two tins plus a mix would clear $59.</li>
+        </ul>
+        <blockquote><p>The holiday order goes wrong when the gift budget and the snack budget are treated as the same money.</p></blockquote>
+        <div class="buy-block">
+            <p><a class="btn-ink" href="https://link.collabglow.com/t/9a69gLWouOx2fjoIoEpoL9eRW1fQDbHojxL91GD0jI3n1HUpQw615C_aEJIwUFpRm4AYqHu1PklVkauRUATUFT5DBTPYKfgsoZ1qeCD4G?url=https%3A%2F%2Fnuts.com" target="_blank" rel="sponsored nofollow noopener">Shop Nuts.com Holiday Treats</a></p>
+        </div>
+        <p>Buy volume cheap, buy format in the middle, and spend the $24.99 only where a container is part of the gift. That split keeps a family table fed and a gift list covered without buying the same flavour twice. Prices and promotions change through the season, so confirm the current figure and the shipping threshold on the product page before you check out.</p>
+        <p style="font-size:13px;color:#888;">Nuts 的內容與價格以官網即時顯示為準（<a href="https://link.collabglow.com/t/9a69gLWouOx2fjoIoEpoL9eRW1fQDbHojxL91GD0jI3n1HUpQw615C_aEJIwUFpRm4AYqHu1PklVkauRUATUFT5DBTPYKfgsoZ1qeCD4G?url=https%3A%2F%2Fnuts.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Éclat &amp; Co</h4>
+                <p>A fashion and beauty review journal for North America and Europe. Style observed, quality verified — every purchase, a considered one.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Footwear &amp; Bags</a>
+                <a href="#">Knitwear &amp; Layers</a>
+                <a href="#">Optic &amp; Accessories</a>
+                <a href="#">Beauty &amp; Skincare</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2026 Éclat &amp; Co. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+    });
+});
+</script>
+</body>
+</html>

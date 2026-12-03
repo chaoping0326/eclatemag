@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lancôme Malaysia: Choosing the Skincare by Skin Type | Éclat Magazine</title>
+    <meta name="description" content="Absolue Longevity MD and Rénergie Collagen+ Lift-Xtend answer different questions. Matching the right serum and cream to your skin before 11.11 cuts the price.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600;1,700&family=Jost:wght@300;400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --ivory: #FCFAF5;
+            --white: #FFFFFF;
+            --ink: #0C0C0E;
+            --cobalt: #1D3FE0;
+            --muted: #6E6E72;
+            --line: #D9D3C8;
+            --transition: all 0.35s ease;
+        }
+        ::selection { background: var(--ink); color: var(--ivory); }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--ivory);
+            color: var(--ink);
+            line-height: 1.8;
+        }
+        h1,h2,h3,h4 { font-family: 'Playfair Display', serif; font-weight: 700; }
+        .container { max-width: 1260px; margin: 0 auto; padding: 0 24px; }
+        header {
+            position: sticky; top: 0; z-index: 999;
+            background: rgba(252,250,245,0.9);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--line);
+        }
+        .nav-wrap { display: flex; justify-content: space-between; align-items: center; height: 76px; }
+        .logo {
+            font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 800;
+            color: var(--ink); text-decoration: none; letter-spacing: -0.5px;
+        }
+        .logo span { color: var(--cobalt); font-style: italic; }
+        .nav-links a {
+            color: var(--muted); text-decoration: none; margin-left: 30px;
+            font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px;
+            text-transform: uppercase; transition: var(--transition);
+        }
+        .nav-links a:hover { color: var(--cobalt); }
+        .article-wrap { max-width: 780px; margin: 70px auto; }
+        .post-meta {
+            font-family: 'Jost', sans-serif; font-size: 12px; letter-spacing: 2px;
+            text-transform: uppercase; color: var(--cobalt); margin-bottom: 24px;
+            border-bottom: 1px solid var(--line); padding-bottom: 20px;
+        }
+        .article-wrap h1 { font-size: 46px; line-height: 1.15; margin-bottom: 34px; font-weight: 800; }
+        .article-wrap h1 em { font-style: italic; color: var(--cobalt); font-weight: 600; }
+        .article-body p { font-size: 17px; color: #3A3A3E; font-weight: 300; margin-bottom: 24px; }
+        .article-body h2 { font-size: 28px; margin: 52px 0 22px; font-weight: 700; }
+        .article-body h2 em { font-style: italic; color: var(--cobalt); }
+        .pros-cons {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin: 48px 0;
+            border: 1px solid var(--line);
+        }
+        .pros, .cons { padding: 32px; }
+        .pros { border-right: 1px solid var(--line); }
+        .pros h3 { font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #2E7D32; margin-bottom: 16px; }
+        .cons h3 { font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #B3261E; margin-bottom: 16px; }
+        .pros p, .cons p { color: var(--muted); font-size: 15px; margin-bottom: 8px; font-weight: 300; }
+        .buy-block {
+            text-align: center; padding: 56px 44px;
+            background: var(--ink); color: var(--ivory); margin: 56px 0;
+        }
+        .buy-block h3 { font-size: 30px; color: var(--ivory); margin-bottom: 14px; }
+        .buy-block h3 em { font-style: italic; color: var(--white); }
+        .buy-block p { color: rgba(252,250,245,0.65); margin-bottom: 12px; font-weight: 300; }
+        .btn-ink {
+            display: inline-block; margin-top: 18px; padding: 15px 42px;
+            background: var(--cobalt); color: #fff; text-decoration: none;
+            font-family: 'Jost', sans-serif; font-weight: 500; letter-spacing: 2px;
+            text-transform: uppercase; font-size: 13px; transition: var(--transition);
+        }
+        .btn-ink:hover { background: var(--white); color: var(--ink); }
+        .related-posts { margin-top: 70px; }
+        .related-posts h2 { font-size: 28px; margin-bottom: 26px; }
+        .related-posts a {
+            color: var(--ink); text-decoration: none; display: block; margin-bottom: 10px;
+            font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase;
+            transition: var(--transition);
+        }
+        .related-posts a:hover { color: var(--cobalt); }
+        footer {
+            background: var(--ivory); border-top: 1px solid var(--line);
+            padding: 56px 0 30px; margin-top: 80px;
+        }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 44px; }
+        .footer-col h4 { font-size: 13px; font-family: 'Jost', sans-serif; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 18px; }
+        .footer-col p { color: var(--muted); font-size: 14px; font-weight: 300; }
+        .footer-col a { display: block; color: var(--muted); text-decoration: none; margin-bottom: 10px; font-size: 14px; transition: var(--transition); }
+        .footer-col a:hover { color: var(--cobalt); }
+        .copyright {
+            text-align: center; font-family: 'Jost', sans-serif; font-size: 12px;
+            letter-spacing: 2px; text-transform: uppercase; color: var(--muted);
+            padding-top: 22px; border-top: 1px solid var(--line);
+        }
+        @media(max-width:768px){ .pros-cons{grid-template-columns:1fr;} .pros{border-right:none;border-bottom:1px solid var(--line);} .footer-grid{grid-template-columns:1fr 1fr;} .article-wrap h1{font-size:34px;} }
+        @media(max-width:600px){ .footer-grid{grid-template-columns:1fr;} .nav-links{display:none;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Éclat<span>&amp;</span>Co</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">The Edit</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published — Nov 5, 2026 · Beauty</div>
+    <h1>Lancôme Malaysia: Choosing the Skincare by Skin Type</h1>
+
+    <div class="article-body">
+        <p>The 11.11 RADIANCE RESET page opens with a number — every RM100 you spend takes RM11 off — and that number is the worst possible starting point for a skincare decision, because it makes the wrong bottle cheaper too. The Lancôme Malaysia site puts two franchises in front of you, Absolue Longevity MD and the Rénergie Collagen+ Lift-Xtend cream, plus a serum that sits underneath both. They are not three strengths of one answer. Read your skin first, then the discount.</p>
+        <h2>Start With the Skin, Not the Campaign</h2>
+        <p>Skin type describes how your face behaves by mid-afternoon, not how it feels after cleansing. Oily skin is shiny at three, not tight at seven in the morning. Dry skin is tight an hour after washing. Combination skin is both, usually with an oily T-zone and dry cheeks. Sensitive skin reacts — it stings or flushes on products other people call gentle. Decide which of those is you on an ordinary Tuesday, then read the table.</p>
+        <table>
+            <thead><tr><th>Skin type or main concern</th><th>Buy first</th><th>Add second</th><th>Leave for later</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Oily, shiny by midday</td><td>The Rénergie Collagen+ Lift-Xtend cream</td><td>The serum</td><td>Absolue, the richer of the two</td></tr>
+            <tr>
+            <td>Dry, tight after cleansing</td><td>Absolue Longevity MD</td><td>The serum</td><td>Anything that promises lift before hydration</td></tr>
+            <tr>
+            <td>Combination</td><td>The serum</td><td>Rénergie cream by day, Absolue at night</td><td>A full routine in one order</td></tr>
+            <tr>
+            <td>First lines, early thirties</td><td>Rénergie Collagen+ Lift-Xtend</td><td>The serum</td><td>Absolue until the cream feels too light</td></tr>
+            <tr>
+            <td>Loss of firmness, forties</td><td>Absolue Longevity MD</td><td>The serum</td><td>A second cream in the same franchise</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://link.collabglow.com/t/41558PMYVZ6hgPS_bshWCGmwVgW67H4ULzpLf3AAyRhfLS5qmNOzkMwBKDtJQlCvyM33ihY0L8IPfuq2odlpWIM3CDrTuXvC2F1uwIFx7?url=http%3A%2F%2Fwww.lancome.com.my" target="_blank" rel="sponsored nofollow noopener">Shop Lancôme</a>.</p>
+        <h2>Two Franchises, Two Questions</h2>
+        <p>Absolue Longevity MD is the longevity line, and the name is the brief: it is aimed at how skin ages over years, which is why it is the richer of the two and why it belongs to the dry and the forty-plus columns. Rénergie Collagen+ Lift-Xtend names collagen and lift in the product name itself, so it is the firming answer — the one to buy when the complaint is that the face has started to travel downward rather than that it feels tight. If you cannot decide between them, your skin type has already decided for you: oily and combination skins usually prefer Rénergie's texture, dry skins usually prefer Absolue's.</p>
+        <h2>The Serum Is the Variable, the Cream Is the Constant</h2>
+        <p>The Génifique Ultimate Serum is the piece both franchises can sit on top of, and it is also the piece the 11.11 event discounts in volume: the site is running a <strong>50ml set with 50ml of gifts</strong> under the line “double your glow”, the same doubling the Absolue soft cream offer uses. That makes the serum the right first purchase for almost everyone, and the right first repeat purchase afterwards. The cream is the constant — you buy it once, you replace it, you do not experiment with it while the serum is still new.</p>
+        <h2>The RM11 Arithmetic and the RM250 Line</h2>
+        <p>Eleven ringgit off every hundred is eleven per cent, and it applies across the basket rather than to selected lines, so the sensible use of it is on the product you were going to buy anyway — not as a reason to add a third item you have not tested. The page also flags exclusive 11.11 sets alongside the discount; treat those as a separate offer rather than something that stacks on top. Watch the delivery line as well: free delivery starts at RM250, so a single serum in the basket may not reach it, and the fix is a second item you actually want, not a filler.</p>
+        <h2>Sets, Doubling and the Refill Habit</h2>
+        <p>The Absolue Soft Cream Set is the other volume offer on the page, built as buy 60ml and get 60ml, with 60ml of gifts in the box. That is a good deal only if you have already finished a jar of that cream — a doubled jar is two years of a product you might not like. The same logic applies to the refill category: a refill is the cheapest way to keep a routine going, but it is a terrible way to try something new, because you are committing to a formula without a first purchase to judge it by.</p>
+        <h2>Six Rules for the First Order</h2>
+        <ul>
+            <li>One serum, one cream. A first order is not a routine.</li>
+            <li>Choose the cream by how your skin feels at three in the afternoon, not after cleansing.</li>
+            <li>Use the 11.11 set on a product you have already finished once, never on an experiment.</li>
+            <li>Keep the second purchase inside the same franchise, so the two products are working on one problem.</li>
+            <li>Do not add a third item to reach free delivery — the delivery saving is smaller than the item.</li>
+            <li>Read the return or exchange page before ordering during a sale event, when volume is highest.</li>
+        </ul>
+        <h2>What Not to Buy First</h2>
+        <p>Do not buy a full Absolue routine if you have never worn a rich cream, and do not buy the lifting cream if your real complaint is tightness — those two mistakes account for most of the unopened jars in a bathroom cabinet. Do not buy two serums at once either: the second will sit behind the first until it expires.</p>
+        <h2>Services Worth Using Before You Spend</h2>
+        <p>Two things on this site cost nothing and are worth using before the basket is built. Beauty Tech Services is the diagnostic side — if you are torn between the two franchises, that is the conversation to have before the 11.11 sets disappear. My Lancôme Rewards is the other: joining is free, and it carries exclusive offers and complimentary treats.</p>
+        <blockquote><p>A discount is not a diagnosis. Buy for the skin you have on a Tuesday.</p></blockquote>
+        <h2>The Three-Bottle Plan</h2>
+        <p>Serum first, because it is the piece that suits nearly every skin type and the piece the 11.11 event doubles. Cream second, chosen by texture rather than by campaign — Rénergie for oily, combination and firmness concerns, Absolue for dry skin and long-term ageing. Third, nothing, until both of those are finished. Three bottles over a year is a routine; five bottles in one order is a storage problem.</p>
+        <div class="buy-block">
+            <p><a class="btn-ink" href="https://link.collabglow.com/t/41558PMYVZ6hgPS_bshWCGmwVgW67H4ULzpLf3AAyRhfLS5qmNOzkMwBKDtJQlCvyM33ihY0L8IPfuq2odlpWIM3CDrTuXvC2F1uwIFx7?url=http%3A%2F%2Fwww.lancome.com.my" target="_blank" rel="sponsored nofollow noopener">Shop Lancôme Malaysia</a></p>
+        </div>
+        <p>Prices, set contents and delivery thresholds are the ones shown on the Malaysian site at the time of writing, and 11.11 offers change daily, so confirm the current listing before checkout.</p>
+        <p style="font-size:13px;color:#888;">Lancôme Malaysia 的內容與價格以官網即時顯示為準（<a href="https://link.collabglow.com/t/41558PMYVZ6hgPS_bshWCGmwVgW67H4ULzpLf3AAyRhfLS5qmNOzkMwBKDtJQlCvyM33ihY0L8IPfuq2odlpWIM3CDrTuXvC2F1uwIFx7?url=http%3A%2F%2Fwww.lancome.com.my" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Éclat &amp; Co</h4>
+                <p>A fashion and beauty review journal for North America and Europe. Style observed, quality verified — every purchase, a considered one.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Footwear &amp; Bags</a>
+                <a href="#">Knitwear &amp; Layers</a>
+                <a href="#">Optic &amp; Accessories</a>
+                <a href="#">Beauty &amp; Skincare</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2026 Éclat &amp; Co. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+    });
+});
+</script>
+</body>
+</html>
