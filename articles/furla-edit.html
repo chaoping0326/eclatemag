@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Furla: the $350 shipping line matters more than the markdown | Éclat Magazine</title>
+    <meta name="description" content="Free shipping above $350, $10 below it, up to 50% off selected items and a two-year warranty: how to build a Furla basket that is not padded to cross the line.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600;1,700&family=Jost:wght@300;400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --ivory: #FCFAF5;
+            --white: #FFFFFF;
+            --ink: #0C0C0E;
+            --cobalt: #1D3FE0;
+            --muted: #6E6E72;
+            --line: #D9D3C8;
+            --transition: all 0.35s ease;
+        }
+        ::selection { background: var(--ink); color: var(--ivory); }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--ivory);
+            color: var(--ink);
+            line-height: 1.8;
+        }
+        h1,h2,h3,h4 { font-family: 'Playfair Display', serif; font-weight: 700; }
+        .container { max-width: 1260px; margin: 0 auto; padding: 0 24px; }
+        header {
+            position: sticky; top: 0; z-index: 999;
+            background: rgba(252,250,245,0.9);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--line);
+        }
+        .nav-wrap { display: flex; justify-content: space-between; align-items: center; height: 76px; }
+        .logo {
+            font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 800;
+            color: var(--ink); text-decoration: none; letter-spacing: -0.5px;
+        }
+        .logo span { color: var(--cobalt); font-style: italic; }
+        .nav-links a {
+            color: var(--muted); text-decoration: none; margin-left: 30px;
+            font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px;
+            text-transform: uppercase; transition: var(--transition);
+        }
+        .nav-links a:hover { color: var(--cobalt); }
+        .article-wrap { max-width: 780px; margin: 70px auto; }
+        .post-meta {
+            font-family: 'Jost', sans-serif; font-size: 12px; letter-spacing: 2px;
+            text-transform: uppercase; color: var(--cobalt); margin-bottom: 24px;
+            border-bottom: 1px solid var(--line); padding-bottom: 20px;
+        }
+        .article-wrap h1 { font-size: 46px; line-height: 1.15; margin-bottom: 34px; font-weight: 800; }
+        .article-wrap h1 em { font-style: italic; color: var(--cobalt); font-weight: 600; }
+        .article-body p { font-size: 17px; color: #3A3A3E; font-weight: 300; margin-bottom: 24px; }
+        .article-body h2 { font-size: 28px; margin: 52px 0 22px; font-weight: 700; }
+        .article-body h2 em { font-style: italic; color: var(--cobalt); }
+        .pros-cons {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin: 48px 0;
+            border: 1px solid var(--line);
+        }
+        .pros, .cons { padding: 32px; }
+        .pros { border-right: 1px solid var(--line); }
+        .pros h3 { font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #2E7D32; margin-bottom: 16px; }
+        .cons h3 { font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #B3261E; margin-bottom: 16px; }
+        .pros p, .cons p { color: var(--muted); font-size: 15px; margin-bottom: 8px; font-weight: 300; }
+        .buy-block {
+            text-align: center; padding: 56px 44px;
+            background: var(--ink); color: var(--ivory); margin: 56px 0;
+        }
+        .buy-block h3 { font-size: 30px; color: var(--ivory); margin-bottom: 14px; }
+        .buy-block h3 em { font-style: italic; color: var(--white); }
+        .buy-block p { color: rgba(252,250,245,0.65); margin-bottom: 12px; font-weight: 300; }
+        .btn-ink {
+            display: inline-block; margin-top: 18px; padding: 15px 42px;
+            background: var(--cobalt); color: #fff; text-decoration: none;
+            font-family: 'Jost', sans-serif; font-weight: 500; letter-spacing: 2px;
+            text-transform: uppercase; font-size: 13px; transition: var(--transition);
+        }
+        .btn-ink:hover { background: var(--white); color: var(--ink); }
+        .related-posts { margin-top: 70px; }
+        .related-posts h2 { font-size: 28px; margin-bottom: 26px; }
+        .related-posts a {
+            color: var(--ink); text-decoration: none; display: block; margin-bottom: 10px;
+            font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase;
+            transition: var(--transition);
+        }
+        .related-posts a:hover { color: var(--cobalt); }
+        footer {
+            background: var(--ivory); border-top: 1px solid var(--line);
+            padding: 56px 0 30px; margin-top: 80px;
+        }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 44px; }
+        .footer-col h4 { font-size: 13px; font-family: 'Jost', sans-serif; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 18px; }
+        .footer-col p { color: var(--muted); font-size: 14px; font-weight: 300; }
+        .footer-col a { display: block; color: var(--muted); text-decoration: none; margin-bottom: 10px; font-size: 14px; transition: var(--transition); }
+        .footer-col a:hover { color: var(--cobalt); }
+        .copyright {
+            text-align: center; font-family: 'Jost', sans-serif; font-size: 12px;
+            letter-spacing: 2px; text-transform: uppercase; color: var(--muted);
+            padding-top: 22px; border-top: 1px solid var(--line);
+        }
+        @media(max-width:768px){ .pros-cons{grid-template-columns:1fr;} .pros{border-right:none;border-bottom:1px solid var(--line);} .footer-grid{grid-template-columns:1fr 1fr;} .article-wrap h1{font-size:34px;} }
+        @media(max-width:600px){ .footer-grid{grid-template-columns:1fr;} .nav-links{display:none;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Éclat<span>&amp;</span>Co</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">The Edit</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published — Nov 18, 2026 · Bags</div>
+    <h1>Furla: the $350 shipping line matters more than the markdown</h1>
+
+    <div class="article-body">
+        <p>A $10 shipping charge on a handbag looks like a rounding error until you read the other half of the sentence: standard shipping is $10, and it is free on orders over $350. That single number decides more baskets than the 50%-off sale does, because it turns a one-item purchase into arithmetic. Add the sale, up to 50% off selected items with further markdowns on the sale page, and the question stops being which bag and becomes which basket.</p>
+        <p><strong>The trap is not the $10.</strong> It is the fifth item bought to avoid it. On a page where wallets, accessories and shoes sit next to the bags, crossing a threshold is easy to do with something you did not want, and the resulting basket is more expensive than the shipping it saved.</p>
+        <h2>The categories, and what each one is for</h2>
+        <table>
+            <thead><tr><th>Category</th><th>What the page lists</th><th>Role in a wardrobe</th><th>Watch out for</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Bags</td><td>Sale section with further markdowns, up to 50% off</td><td>The one piece the outfit is built around</td><td>A colour that works with one coat only</td></tr>
+            <tr>
+            <td>Mini bags and pouches</td><td>Presented for the party season</td><td>An evening bag</td><td>Buying it before the outfit exists</td></tr>
+            <tr>
+            <td>Crossbody bags</td><td>Listed for festive occasions</td><td>The everyday-to-evening bridge</td><td>A second one in the same size</td></tr>
+            <tr>
+            <td>Wallets and small leather goods</td><td>In the sale and in the gift guide</td><td>The reliable gift</td><td>Adding one only to reach $350</td></tr>
+            <tr>
+            <td>Accessories</td><td>In the sale</td><td>The finishing item</td><td>Buying three to cross the threshold</td></tr>
+            <tr>
+            <td>Shoes</td><td>In the sale</td><td>Supporting the bag, not the reverse</td><td>Buying shoes to match one bag</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://link.collabglow.com/t/29e9W6yByqy9umZT6mFeVJOPEvjIjzXHZUX2NNsmIjHTI_bblbt9JC11GPfkAkQvQbY5nDCT5qjoQqwfkQlKNbiVzL7pgxuvvGYhmoCby?url=https%3A%2F%2Fwww.furla.com" target="_blank" rel="sponsored nofollow noopener">Shop Furla</a>.</p>
+        <p>The last column is the one that saves money. Each category has a specific way of going wrong, and the wrong version is usually cheaper than the right one, which is exactly why it gets bought.</p>
+        <h2>The Arizona at $598 is the reference point</h2>
+        <p>The Furla Arizona shoulder bag in size M is listed at $598 and appears in several colourways, which makes it the page's anchor for what a structured shoulder bag costs here at full price. Any bag below it is being compared with it, whether or not you intend to. The useful question is not whether the Arizona is worth $598, but whether a marked-down colourway of the same model is the same bag for less: it usually is, and the only difference is whether the colour was this season's.</p>
+        <h2>Three levers, and how they interact</h2>
+        <p>There are three separate levers on the page and they are announced separately, so treat them separately. The sale changes the item price. The threshold changes the basket total. The newsletter discount of 10% off a first purchase is tied to a first order and only ever arrives once. The sensible order is to choose the bag at its sale price, then look at whether the basket is above or below $350, and only then decide what to do about the first-order discount, because a discount applied to a padded basket is a discount on the padding.</p>
+        <h2>A two-year warranty changes what you are buying</h2>
+        <p>Furla states a two-year warranty on its products, and offers customer service to answer questions during the purchase. On a bag meant to be carried daily, that changes the arithmetic more than a 10% discount does. A cheaper bag with no cover is not cheaper if the strap fails in the second year, and a bag with two years of cover is one you keep the receipt for, register, and treat as an object rather than a season.</p>
+        <h2>One bag, then one small leather good</h2>
+        <p>The most common bad basket on a page like this is one bag plus three small items bought to pass a threshold. The better pattern is one bag in a colour that works with at least three things you already own, plus one wallet if you actually need one. If that lands under $350, pay the $10 and keep the basket small. Ten dollars is less than the cheapest filler that would cross the line, and far less than the cost of a second bag you did not plan to buy.</p>
+        <h2>The gift guide is a different page from the sale</h2>
+        <p>The gift guide and the sale are separate entry points and they reward different behaviour. The sale rewards patience: markdowns deepen on selected items and the sale page carries further reductions. The gift guide rewards a deadline: it is organised by occasion, which is what you want in the week before a date you cannot move. If the bag is a gift, start from the gift guide and then check the sale for the same model. If the bag is for you, start from the sale and use the guide only to see which shapes the brand thinks are presentable.</p>
+        <h2>How you pay is part of the decision</h2>
+        <p>The page lists Visa, Mastercard and American Express alongside Afterpay, Klarna, Amazon Pay, PayPal and Apple Pay. That matters for a two-year purchase: a bag split into instalments is not cheaper, but it is easier to justify in the month the sale lands. The one rule worth keeping is that the schedule should never change which bag you choose. If the Arizona at $598 is only comfortable spread over several payments, the honest conclusion is a different bag, not a longer plan.</p>
+        <h2>What to skip</h2>
+        <ul>
+            <li>A filler purchase added only to avoid the $10 shipping charge.</li>
+            <li>A second crossbody in the same size and a slightly different shade.</li>
+            <li>A party mini bag bought before the outfit it belongs to.</li>
+            <li>A sale colourway chosen because it is marked down rather than because it suits you.</li>
+            <li>Shoes bought to match one bag instead of to be worn.</li>
+        </ul>
+        <blockquote><p>The $10 is not the expense. The $60 filler bought to avoid it is.</p></blockquote>
+        <h2>The short version</h2>
+        <p>Choose the bag first at whatever the sale price is, and check the colour against three outfits you already own. If the basket clears $350, shipping is free and one more item is a genuine saving; if it does not, pay the $10 and stop. Spend the first-order discount on the basket that contains the bag, not on a test purchase. Keep the receipt for the two-year warranty. And use the Arizona at $598 as the yardstick: a marked-down colourway of the same model is the same bag for less money.</p>
+        <div class="buy-block">
+            <p><a class="btn-ink" href="https://link.collabglow.com/t/29e9W6yByqy9umZT6mFeVJOPEvjIjzXHZUX2NNsmIjHTI_bblbt9JC11GPfkAkQvQbY5nDCT5qjoQqwfkQlKNbiVzL7pgxuvvGYhmoCby?url=https%3A%2F%2Fwww.furla.com" target="_blank" rel="sponsored nofollow noopener">Shop Furla</a></p>
+        </div>
+        <p>Prices, the shipping threshold, the sale selection and the warranty terms are as shown on the site; promotions and stock change, so the totals and terms at checkout are the ones that apply.</p>
+        <p style="font-size:13px;color:#888;">Furla 的內容與價格以官網即時顯示為準（<a href="https://link.collabglow.com/t/29e9W6yByqy9umZT6mFeVJOPEvjIjzXHZUX2NNsmIjHTI_bblbt9JC11GPfkAkQvQbY5nDCT5qjoQqwfkQlKNbiVzL7pgxuvvGYhmoCby?url=https%3A%2F%2Fwww.furla.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Éclat &amp; Co</h4>
+                <p>A fashion and beauty review journal for North America and Europe. Style observed, quality verified — every purchase, a considered one.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Footwear &amp; Bags</a>
+                <a href="#">Knitwear &amp; Layers</a>
+                <a href="#">Optic &amp; Accessories</a>
+                <a href="#">Beauty &amp; Skincare</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2026 Éclat &amp; Co. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+    });
+});
+</script>
+</body>
+</html>
